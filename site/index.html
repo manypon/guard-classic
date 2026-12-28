@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08060f">
+  <meta name="description" content="Guard Classic — бесплатное неофициальное расширение manypon, которое возвращает привычный внешний вид форума Arizona Guard.">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guard Classic — manypon">
+  <meta property="og:description" content="Верни привычный форум Arizona Guard. Открытый код, без регистрации и телеметрии.">
+  <title>Guard Classic — manypon</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v5m-6 0h12"/></symbol>
+    <symbol id="i-toggle" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="6"/><circle cx="16" cy="12" r="3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 9 4v5c0 5-3 8-9 11-6-3-9-6-9-11V6l9-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 4l-4 16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 3-2Z"/><path d="M7 11h.01M12 11h.01M17 11h.01" stroke-width="2.8"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chrome" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 8h9M8.5 14 4 6m10.5 9.5L10 22"/></symbol>
+    <symbol id="i-firefox" viewBox="0 0 24 24"><path d="M20 6c2 2 3 5 2 8-1 5-5 8-10 8C5 22 2 18 2 12c0-4 3-8 7-10 0 3 1 5 3 6-5-1-7 3-6 6 1 4 7 6 11 2 3-3 2-7-1-8 0 4-2 5-4 4 3-3 4-6 2-10 3 0 6 2 6 4Z"/></symbol>
+    <symbol id="i-edge" viewBox="0 0 24 24"><path d="M2 12a10 10 0 0 1 20-1c0 3-3 4-6 3H8c1 5 7 7 11 3-2 4-8 6-12 3-4-2-5-6-3-10 2-4 8-5 12-1"/></symbol>
+    <symbol id="i-opera" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="8" ry="10"/><ellipse cx="12" cy="12" rx="4" ry="7"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header shell">
+    <a class="brand" href="#home" aria-label="manypon, Guard Classic — главная"><span class="slashes">//</span><span>manypon <span class="slash-divider">/</span> <b>guard classic</b></span></a>
+    <nav class="tabs" aria-label="Разделы сайта">
+      <a href="#home" data-page aria-current="page">Главная</a>
+      <a href="#install" data-page>Установка</a>
+      <a href="#updates" data-page>Обновления</a>
+      <a href="#support" data-page>Поддержка</a>
+    </nav>
+    <a class="header-github" href="https://github.com/manypon/guard-classic" rel="noopener noreferrer" target="_blank">GitHub <svg class="icon"><use href="#i-external"/></svg></a>
+  </header>
+  <main id="main" class="shell">
+    <section class="page home" id="home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="version-chip">v1.0.13</span> БЕСПЛАТНОЕ РАСШИРЕНИЕ</div>
+          <h1 id="home-title">Guard <span>Classic.</span></h1>
+          <p class="lead">Верни привычный форум Arizona Guard.</p>
+          <p class="summary">Знакомое оформление, без лишних настроек. Установи расширение и переключай дизайн в один клик.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#install">Установить расширение <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a class="text-link" href="https://github.com/manypon/guard-classic" target="_blank" rel="noopener noreferrer">Открытый код <svg class="icon"><use href="#i-external"/></svg></a>
+          </div>
+          <div class="trust-strip"><span>Без регистрации</span><span>Без телеметрии</span></div>
+        </div>
+        <figure class="workspace" aria-label="Предпросмотр Guard Classic в гостевой версии форума">
+          <div class="workspace-frame">
+            <img class="workspace-background" src="./assets/workspace.png" alt="" width="1536" height="1024" fetchpriority="high">
+            <a class="screen" href="./assets/forum-guest.png" target="_blank" rel="noopener noreferrer" aria-label="Открыть реальный скриншот форума с Guard Classic">
+              <img src="./assets/forum-guest.png" alt="Реальный гостевой скриншот форума Arizona Guard с расширением Guard Classic" width="1868" height="995">
+            </a>
+          </div>
+          <figcaption class="preview-caption"><span><span class="status-point"></span> Предпросмотр форума</span><span>Реальный гостевой скриншот</span></figcaption>
+        </figure>
+      </div>
+      <div class="benefits" aria-label="Возможности расширения">
+        <article class="benefit"><svg class="icon feature-icon"><use href="#i-layers"/></svg><div><h2>Привычный стиль</h2><p>Знакомый внешний вид разделов, тем и профилей.</p></div></article>
+        <article class="benefit"><svg class="icon feature-icon"><use href="#i-monitor"/></svg><div><h2>Локальная работа</h2><p>Меняет только визуальное оформление форума.</p></div></article>
+        <article class="benefit"><svg class="icon feature-icon"><use href="#i-toggle"/></svg><div><h2>Один переключатель</h2><p>Верни текущий интерфейс в любой момент.</p></div></article>
+      </div>
+      <div class="browser-strip" aria-label="Браузеры и доступность">
+        <a href="#install" class="browser-mini"><svg class="icon browser-icon"><use href="#i-firefox"/></svg><div><b>Firefox</b><span>На проверке в Mozilla Add-ons</span></div></a>
+        <a href="#install" class="browser-mini"><svg class="icon browser-icon"><use href="#i-chrome"/></svg><div><b>Chrome / Chromium</b><span>Скачать с сайта</span></div></a>
+        <a href="#install" class="browser-mini"><svg class="icon browser-icon"><use href="#i-edge"/></svg><div><b>Edge</b><span>Скачать с сайта</span></div></a>
+        <a href="#install" class="browser-mini"><svg class="icon browser-icon"><use href="#i-opera"/></svg><div><b>Opera</b><span>ZIP · магазин на проверке</span></div></a>
+      </div>
+    </section>
+    <section class="page interior" id="install" aria-labelledby="install-title">
+      <div class="page-heading"><div class="eyebrow">01 / РАСШИРЕНИЕ ДЛЯ БРАУЗЕРА</div><h1 id="install-title">Установка<span>.</span></h1><p class="lead">Выбери браузер и установи Guard Classic.</p></div>
+      <div class="download-grid">
+        <article class="download-card">
+          <div class="download-head"><svg class="icon browser-icon"><use href="#i-firefox"/></svg><h2>Firefox</h2></div>
+          <span class="state pending">На проверке</span>
+          <p>Пакет 1.0.7 передан в Mozilla Add-ons. Версия 1.0.8 подготовлена, но ещё не подписана.</p>
+          <a class="button outline" href="https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/" target="_blank" rel="noopener noreferrer">Страница магазина <svg class="icon"><use href="#i-external"/></svg></a>
+          <details class="developer-note"><summary>Временная установка для разработки</summary><p>Обычная установка требует подписи Mozilla. Для тестирования распакуй неподписанный ZIP 1.0.8, открой <code>about:debugging#/runtime/this-firefox</code> и выбери <code>manifest.json</code> через загрузку временного дополнения. После перезапуска браузера нужно загрузить заново.</p><a href="https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Firefox-AMO-1.0.8.zip">Исходный ZIP 1.0.8</a></details>
+        </article>
+        <article class="download-card">
+          <div class="download-head"><svg class="icon browser-icon"><use href="#i-chrome"/></svg><h2>Chrome / Chromium</h2></div>
+          <span class="state">Версия 1.0.13</span><p>Ручная установка распакованного расширения. ZIP не является пакетом из Chrome Web Store.</p>
+          <a class="button primary" href="https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip">Скачать ZIP <svg class="icon"><use href="#i-download"/></svg></a>
+        </article>
+        <article class="download-card">
+          <div class="download-head"><svg class="icon browser-icon"><use href="#i-edge"/></svg><h2>Edge</h2></div>
+          <span class="state">Версия 1.0.13</span><p>Использует сборку Chromium. Тест совместимости в Edge ещё не выполнен.</p>
+          <a class="button primary" href="https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip">Скачать ZIP <svg class="icon"><use href="#i-download"/></svg></a>
+        </article>
+        <article class="download-card">
+          <div class="download-head"><svg class="icon browser-icon"><use href="#i-opera"/></svg><h2>Opera</h2></div>
+          <span class="state pending">1.0.13 · на проверке</span><p>Совместимость проверена. Opera Add-ons рассматривает заявку; ZIP доступен для ручной установки.</p>
+          <a class="button primary" href="https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Opera-1.0.13.zip">Скачать ZIP <svg class="icon"><use href="#i-download"/></svg></a>
+          <a class="small-link" href="https://addons.opera.com/ru/extensions/details/guard-classic-for-arizona-guard/" target="_blank" rel="noopener noreferrer">Страница магазина <svg class="icon"><use href="#i-external"/></svg></a>
+        </article>
+      </div>
+      <div class="instruction-panel panel">
+        <div class="instruction-top"><div><div class="eyebrow">ШАГ ЗА ШАГОМ</div><h2>Ручная установка</h2></div><div class="browser-options" role="group" aria-label="Выбери браузер для инструкции"><button data-browser="chrome" aria-pressed="true" type="button">Chrome</button><button data-browser="edge" aria-pressed="false" type="button">Edge</button><button data-browser="opera" aria-pressed="false" type="button">Opera</button></div></div>
+        <ol class="steps">
+          <li><div><b>Скачай ZIP-архив</b><p>Выбери сборку для своего браузера в карточках выше.</p></div></li>
+          <li><div><b>Распакуй архив в постоянную папку</b><p>Например, в «Документы». Не удаляй папку после установки.</p></div></li>
+          <li><div><b>Открой менеджер расширений</b><div class="command-line"><code id="browser-address">chrome://extensions</code><button class="copy-button" type="button" aria-label="Скопировать адрес" id="copy-address"><svg class="icon"><use href="#i-copy"/></svg> <span>Копировать</span></button></div><span class="copy-status" id="copy-status" aria-live="polite"></span><p>Вставь адрес в строку браузера и включи режим разработчика.</p><noscript><p>Для Edge: <code>edge://extensions</code>; для Opera: <code>opera://extensions</code>.</p></noscript></div></li>
+          <li><div><b>Нажми «Загрузить распакованное расширение»</b><p>Выбери папку с <code>manifest.json</code>, открой форум и обнови страницу.</p></div></li>
+        </ol>
+        <p class="instruction-note"><svg class="icon"><use href="#i-shield"/></svg> Не отключай защитные механизмы браузера. Загружай расширение только из этого репозитория или официального магазина после одобрения.</p>
+        <a class="text-link" href="https://forum.arzguard.com/" target="_blank" rel="noopener noreferrer">Открыть форум <svg class="icon"><use href="#i-external"/></svg></a>
+      </div>
+    </section>
+    <section class="page interior" id="updates" aria-labelledby="updates-title">
+      <div class="page-heading"><div class="eyebrow">02 / ИСТОРИЯ ВЕРСИЙ</div><h1 id="updates-title">Обновления<span>.</span></h1><p class="lead">Новые версии, исправления и статус публикации.</p></div>
+      <div class="content-grid">
+        <div class="timeline">
+          <article class="release panel"><div class="release-top"><div><span class="eyebrow">CHROMIUM · OPERA</span><h2>1.0.13</h2></div><span class="state">Актуальная версия</span></div>
+            <ul><li>Восстановлен прежний логотип форума с его официального домена.</li><li>Подготовлена отдельная сборка Opera; совместимость Opera проверена.</li><li>Исправления оформления регистрации и переключателей из предыдущих версий.</li></ul>
+            <a class="text-link" href="https://github.com/manypon/guard-classic/releases/tag/v1.0.13" target="_blank" rel="noopener noreferrer">Посмотреть релиз <svg class="icon"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="release panel"><div class="release-top"><div><span class="eyebrow">FIREFOX</span><h2>1.0.8</h2></div><span class="state pending">Подготовлена</span></div>
+            <p>Сборка 1.0.8 готова, но ещё не подписана. Версия 1.0.7 находится на проверке Mozilla Add-ons.</p>
+            <a class="text-link" href="#install">Варианты установки <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="release panel"><div class="release-top"><div><span class="eyebrow">CHROMIUM</span><h2>1.0.12</h2></div><span class="state">Предыдущая</span></div><ul><li>Исправлены отступы формы регистрации.</li><li>Уточнено оформление переключателей.</li></ul></article>
+        </div>
+        <aside class="update-aside panel"><div class="eyebrow">ТЕКУЩИЕ СБОРКИ</div><h2>Версии</h2><dl class="version-list"><div><dt>Chromium</dt><dd>1.0.13</dd></div><div><dt>Opera</dt><dd>1.0.13</dd></div><div><dt>Firefox</dt><dd>1.0.8</dd></div></dl><div class="divider"></div><h3>Как обновить?</h3><p>Скачай новый ZIP, замени файлы в папке установленного расширения и нажми «Перезагрузить» в менеджере расширений. Затем обнови страницу форума.</p><a class="button outline" href="#install">К установке <svg class="icon"><use href="#i-arrow"/></svg></a></aside>
+      </div>
+    </section>
+    <section class="page interior" id="support" aria-labelledby="support-title">
+      <div class="page-heading"><div class="eyebrow">03 / ПОМОЩЬ И ОТВЕТЫ</div><h1 id="support-title">Поддержка<span>.</span></h1><p class="lead">Поможем разобраться с Guard Classic.</p></div>
+      <div class="content-grid support-grid">
+        <article class="panel faq"><h2>Частые вопросы</h2>
+          <details open><summary>Расширение не работает?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Проверь, включено ли расширение, и обнови страницу <a href="https://forum.arzguard.com/" target="_blank" rel="noopener noreferrer">форума</a>. Если не помогло, проверь установленную версию и попробуй перезагрузить расширение в менеджере браузера.</p></details>
+          <details><summary>Как вернуть новый дизайн форума?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Нажми на значок Guard Classic на панели расширений и выключи классическое оформление. Текущий дизайн форума вернётся, повторная установка не требуется.</p></details>
+          <details><summary>Как обновить расширение?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Скачай актуальный ZIP в разделе <a href="#install">«Установка»</a>, распакуй файлы в ту же папку, нажми «Перезагрузить» в менеджере расширений и обнови форум.</p></details>
+          <details><summary>Почему Firefox пока недоступен в магазине?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Версия 1.0.7 проходит проверку Mozilla, а 1.0.8 подготовлена. Обычная установка станет доступна после одобрения и подписи. Неподписанная сборка предназначена для временной загрузки в режиме разработки.</p></details>
+          <details><summary>Какие данные собираются?<svg class="icon"><use href="#i-chevron"/></svg></summary><p>Guard Classic меняет визуальный вид только на forum.arzguard.com. Расширение сохраняет выбор оформления локально, не собирает персональные данные, не управляет аккаунтом и не изменяет процессы аутентификации. <a href="https://github.com/manypon/guard-classic/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Подробнее</a>.</p></details>
+        </article>
+        <aside class="panel report-card"><svg class="icon report-icon"><use href="#i-chat"/></svg><h2>Не нашёл ответ?</h2><p>Опиши проблему: браузер, версию расширения, страницу и что именно не работает.</p><p class="small">Перед прикреплением скриншотов скрой личные данные.</p><a class="button outline" href="https://github.com/manypon/guard-classic/issues/new" target="_blank" rel="noopener noreferrer">Сообщить о проблеме <svg class="icon"><use href="#i-external"/></svg></a></aside>
+      </div>
+      <article class="panel privacy"><svg class="icon feature-icon"><use href="#i-shield"/></svg><div><h2>Конфиденциальность</h2><p>Guard Classic меняет только оформление. На сайте нет регистрации, аналитики, сторонних трекеров или рекламных скриптов.</p><a href="https://github.com/manypon/guard-classic/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Описание конфиденциальности расширения</a></div></article>
+    </section>
+  </main>
+  <footer class="footer shell">
+    <div><a href="https://manypon.ru/" rel="noopener noreferrer" target="_blank">© 2026 manypon</a> <span class="footer-sep">/</span> <a href="https://github.com/manypon/guard-classic/blob/main/LICENSE" rel="noopener noreferrer" target="_blank">MIT</a></div>
+    <span>Неофициальное расширение. Не связано с администрацией Arizona Guard.</span>
+  </footer>
+</body>
+</html>
