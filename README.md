@@ -9,7 +9,7 @@
 | Firefox (настольная версия) | 1.0.8 | [Mozilla Add-ons](https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/): 1.0.7 на проверке, обновление 1.0.8 готовится к отправке |
 | Chrome / Chromium | 1.0.13 | [Скачать ZIP](packages/Guard-Classic-Chromium-1.0.13.zip) |
 | Microsoft Edge | 1.0.13 | [Скачать ZIP Chromium](packages/Guard-Classic-Chromium-1.0.13.zip); тест в Edge пока не выполнен |
-| Opera | 1.0.13 | [Скачать ZIP Opera](packages/Guard-Classic-Opera-1.0.13.zip); карточка магазина готовится |
+| Opera | 1.0.13 | [Скачать ZIP Opera](packages/Guard-Classic-Opera-1.0.13.zip); отправлена на модерацию в [Opera Add-ons](https://addons.opera.com/ru/extensions/details/guard-classic-for-arizona-guard/) |
 
 ## Возможности
 
