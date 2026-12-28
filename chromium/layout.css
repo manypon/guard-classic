@@ -116,9 +116,9 @@ html.ag-classic .p-nav-smallLogo > a::after {
   content: none !important;
   display: none !important;
 }
-/* Native site logo, styled locally. The underlying real link is untouched. */
+/* Restore the legacy logo from the forum itself. The real link is untouched. */
 html.ag-classic :is(.p-header-logo,.p-nav-smallLogo) img {
-  /* Preserve the native site logo in the public build. */
+  content: url('https://forum.arzguard.com/data/assets/logo/logo.svg') !important;
   width: 180px !important;
   max-width: 100% !important;
   height: auto !important;

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Guard Classic for Arizona Guard",
   "short_name": "Guard Classic",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Возвращает привычное старое оформление форума Arizona Guard. Работает только на forum.arzguard.com.",
   "browser_specific_settings": {
     "gecko": {
