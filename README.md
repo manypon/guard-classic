@@ -9,7 +9,7 @@
 | Firefox (настольная версия) | 1.0.7 | На проверке в [Mozilla Add-ons](https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/) |
 | Chrome / Chromium | 1.0.12 | [Релизы GitHub](https://github.com/manypon/guard-classic/releases) |
 | Microsoft Edge | 1.0.12 | Ручная установка Chromium-сборки; тест в Edge пока не выполнен |
-| Opera | 1.0.12 | Chromium-сборка проверена в настольной Opera; публикация в каталоге не выполнена |
+| Opera | 1.0.12 | Chromium-сборка проверена в настольной Opera; пакет для Opera Add-ons загружен, карточка готовится к модерации |
 
 ## Возможности
 
@@ -35,6 +35,7 @@
 
 - `chromium/` — расширение Manifest V3, версия 1.0.12.
 - `firefox/` — расширение 1.0.7, соответствующее отправленной на проверку сборке.
+- `opera/manifest.json` — вариант манифеста для Opera Add-ons. Для сборки скопируйте содержимое `chromium/`, замените `manifest.json` этим файлом и упакуйте содержимое папки в ZIP. Отличие — `short_name` из 12 символов.
 
 Не требуется сборщик или установка зависимостей.
 
