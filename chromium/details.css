@@ -1,0 +1,1297 @@
+/*
+ * Arizona Guard Classic — content surfaces and controls.
+ * Based on the archived dark palette (February 2026).
+ * Presentation only. Keep live HTML, links, input types, states, permissions,
+ * role banners, verified markers, event handlers and all forum actions intact.
+ */
+html.ag-classic#XF {
+  --ag-detail-surface: #1e1e2d;
+  --ag-detail-bg: #151521;
+  --ag-detail-inset: #1b1b29;
+  --ag-detail-line: #2b2b40;
+  --ag-detail-line-soft: #252537;
+  --ag-detail-accent: #50cd89;
+  --ag-detail-accent-bg: rgba(80, 205, 137, .10);
+  --ag-detail-text: #fff;
+  --ag-detail-muted: #a1a5b7;
+  --ag-detail-secondary: #8d8d9e;
+}
+
+/* Topic headings, breadcrumbs and page navigation. */
+html.ag-classic#XF .p-body-header .p-title-value {
+  color: var(--ag-detail-text) !important;
+  font-weight: 400 !important;
+  font-size: 24px !important;
+  line-height: 1.4 !important;
+}
+html.ag-classic#XF .p-body-header .p-description,
+html.ag-classic#XF .p-breadcrumbs,
+html.ag-classic#XF .p-breadcrumbs a {
+  color: var(--ag-detail-secondary) !important;
+}
+html.ag-classic#XF .p-breadcrumbs a:hover,
+html.ag-classic#XF .p-body-header .p-description a:hover {
+  color: var(--ag-detail-accent) !important;
+}
+
+/* Real post nodes, independent of the site's asynchronous editor controls. */
+html.ag-classic#XF .block--messages > .block-container,
+html.ag-classic#XF .block--messages .block-body {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+html.ag-classic#XF .message {
+  background: var(--ag-detail-surface) !important;
+  color: var(--ag-detail-text) !important;
+  border: 1px solid var(--ag-detail-line) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  margin-bottom: 12px !important;
+}
+html.ag-classic#XF .message-inner {
+  background: none !important;
+}
+html.ag-classic#XF .message-cell--user {
+  background: var(--ag-detail-inset) !important;
+  color: var(--ag-detail-text) !important;
+  border-right-color: var(--ag-detail-line) !important;
+  border-radius: 11px 0 0 11px !important;
+  padding: 14px !important;
+}
+html.ag-classic#XF .message-cell--main {
+  background: transparent !important;
+  color: var(--ag-detail-text) !important;
+  border-radius: 0 11px 11px 0 !important;
+  min-width: 0 !important;
+  padding: 14px !important;
+}
+html.ag-classic#XF .message-user,
+html.ag-classic#XF .guard-post-author {
+  background: transparent !important;
+  color: var(--ag-detail-text) !important;
+}
+html.ag-classic#XF .message-userArrow::after {
+  border-right-color: var(--ag-detail-surface) !important;
+}
+html.ag-classic#XF .message-userArrow::before {
+  border-right-color: var(--ag-detail-line) !important;
+}
+html.ag-classic#XF .message-name {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+html.ag-classic#XF .message-name .username:not([style]),
+html.ag-classic#XF .message-name .username:hover {
+  color: var(--ag-detail-text);
+}
+html.ag-classic#XF :is(.message-userTitle, .message-userExtras, .message-userExtras dt, .message-attribution, .message-lastEdit) {
+  color: var(--ag-detail-secondary) !important;
+  font-size: 12px !important;
+}
+html.ag-classic#XF .message-userExtras dd {
+  color: var(--ag-detail-muted) !important;
+}
+html.ag-classic#XF .message-attribution {
+  border-bottom-color: var(--ag-detail-line-soft) !important;
+}
+html.ag-classic#XF .message-attribution a {
+  color: var(--ag-detail-muted) !important;
+}
+html.ag-classic#XF .message-attribution a:hover {
+  color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .messageOwner-Indicator {
+  background: rgba(4, 200, 200, .1) !important;
+  color: #04c8c8 !important;
+  border-radius: 6px !important;
+  padding: 2px 6px 3px !important;
+}
+html.ag-classic#XF .message-body {
+  font-family: var(--ag-font, Poppins, "Helvetica Neue", Helvetica, Arial, sans-serif) !important;
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  color: var(--ag-detail-text) !important;
+}
+html.ag-classic#XF .message-body a:not(.username):not(.button):not([class*="label"]) {
+  color: var(--ag-detail-accent);
+}
+html.ag-classic#XF .message-footer {
+  border-color: var(--ag-detail-line-soft) !important;
+}
+html.ag-classic#XF :is(.message-actionBar .actionBar-action, .actionBar-action) {
+  color: var(--ag-detail-secondary) !important;
+}
+html.ag-classic#XF :is(.message-actionBar .actionBar-action, .actionBar-action):hover {
+  color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF :is(.message-signature, .message-lastEdit) {
+  border-color: var(--ag-detail-line-soft) !important;
+  color: var(--ag-detail-secondary) !important;
+}
+html.ag-classic#XF .reactionsBar {
+  background: #1d1d2b !important;
+  border: 1px dashed var(--ag-detail-line) !important;
+  border-left: 3px solid var(--ag-detail-accent) !important;
+  border-radius: 12px !important;
+  color: var(--ag-detail-muted) !important;
+  font-size: 12px !important;
+  margin-top: 6px !important;
+  padding: 6px !important;
+}
+html.ag-classic#XF .reactionsBar-link,
+html.ag-classic#XF .reactionSummary a {
+  color: var(--ag-detail-accent) !important;
+}
+
+/* BBCode styling retains actual margins, expansion controls, spoiler states,
+   text color authored by the poster, and every hidden-content restriction. */
+html.ag-classic#XF .bbCodeBlock {
+  background: var(--ag-detail-inset) !important;
+  border-color: var(--ag-detail-line) !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .bbCodeBlock.bbCodeBlock--quote {
+  background: #392f28 !important;
+  color: #ffc700 !important;
+  border-color: #ffc700 !important;
+}
+html.ag-classic#XF .bbCodeBlock.bbCodeBlock--spoiler {
+  background: #3a2434 !important;
+  border-color: #f1416c !important;
+}
+html.ag-classic#XF .bbCodeBlock.bbCodeBlock--unfurl {
+  background: #1c3238 !important;
+  border-color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .bbCodeBlock .bbCodeBlock-title {
+  color: inherit !important;
+  border-color: currentColor !important;
+  background: transparent !important;
+}
+html.ag-classic#XF .bbCodeBlock--quote .bbCodeBlock-expandLink {
+  background: linear-gradient(transparent, #392f28 80%) !important;
+}
+html.ag-classic#XF .bbCodeBlock--spoiler .bbCodeBlock-expandLink {
+  background: linear-gradient(transparent, #3a2434 80%) !important;
+}
+html.ag-classic#XF :is(.bbCodeCode, .bbCodeInline) {
+  background: var(--ag-detail-inset) !important;
+  border-color: var(--ag-detail-line) !important;
+  color: var(--ag-detail-muted) !important;
+}
+html.ag-classic#XF :is(.attachmentList, .attachment) {
+  background: var(--ag-detail-inset) !important;
+  border-color: var(--ag-detail-line) !important;
+}
+
+/* User profiles / member cards, preserving custom banners and role icons. */
+html.ag-classic#XF :is(.memberHeader, .memberHeader-main, .memberHeader-content, .memberHeader-blurb, .memberHeader-buttons, .memberTooltip) {
+  color: var(--ag-detail-text);
+  border-color: var(--ag-detail-line) !important;
+}
+html.ag-classic#XF :is(.memberHeader, .memberTooltip, .memberTooltip-content, .memberHeader-content, .memberHeader-main) {
+  background-color: var(--ag-detail-surface) !important;
+  box-shadow: none !important;
+}
+html.ag-classic#XF :is(.memberHeader-banners, .memberHeader-info, .memberHeader-blurb, .memberTooltip-blurb) {
+  color: var(--ag-detail-secondary) !important;
+}
+html.ag-classic#XF :is(.memberHeader-name, .memberTooltip-name) {
+  color: var(--ag-detail-text) !important;
+  font-weight: 600 !important;
+}
+html.ag-classic#XF :is(.memberHeader-stats, .memberHeader-buttons, .memberTooltip-actions) {
+  border-color: var(--ag-detail-line) !important;
+}
+html.ag-classic#XF :is(.block-tabHeader, .tabs) {
+  background-color: var(--ag-detail-surface) !important;
+  border-color: var(--ag-detail-line) !important;
+}
+html.ag-classic#XF :is(.block-tabHeader .tabs-tab, .tabs .tabs-tab) {
+  color: var(--ag-detail-secondary) !important;
+}
+html.ag-classic#XF :is(.block-tabHeader .tabs-tab, .tabs .tabs-tab):is(:hover, .is-active) {
+  color: var(--ag-detail-accent) !important;
+  border-color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .memberTooltip .pairs dt,
+html.ag-classic#XF .memberHeader .pairs dt {
+  color: var(--ag-detail-secondary) !important;
+}
+
+/* Native XenForo form elements. Do not touch values, labels or validation.
+   This applies equally to login and posting forms without observing them. */
+html.ag-classic#XF :is(.input, textarea.input, select.input, .inputGroup-text, .inputChoices) {
+  background-color: var(--ag-detail-inset) !important;
+  border-color: var(--ag-detail-line) !important;
+  border-radius: 12px !important;
+  color: var(--ag-detail-muted) !important;
+  box-shadow: none !important;
+}
+html.ag-classic#XF :is(input.input, textarea.input, select.input) {
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  padding: 10px !important;
+}
+html.ag-classic#XF .input::placeholder {
+  color: var(--ag-detail-secondary) !important;
+  opacity: 1 !important;
+}
+html.ag-classic#XF :is(.input, .inputGroup):is(:focus, :focus-within, .is-focused) {
+  border-color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF :is(.input, .button, .pageNav-page a, .menu-linkRow):focus-visible {
+  outline: 2px solid var(--ag-detail-accent) !important;
+  outline-offset: 2px !important;
+}
+html.ag-classic#XF :is(.input[aria-invalid="true"], .input.is-error) {
+  border-color: #f1416c !important;
+}
+html.ag-classic#XF :is(.input:disabled, .input[disabled]) {
+  opacity: .65 !important;
+}
+html.ag-classic#XF :is(.inputGroup .input:first-child, .inputGroup-text:first-child) {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+html.ag-classic#XF :is(.inputGroup .input:last-child, .inputGroup-text:last-child) {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+html.ag-classic#XF input:is([type="checkbox"], [type="radio"]) {
+  accent-color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF :is(.formRow, .formRow > dt, .formRow > dd, .formSubmitRow-main, .formSubmitRow-bar) {
+  border-color: var(--ag-detail-line) !important;
+  background-color: transparent !important;
+}
+html.ag-classic#XF :is(.formRow-label, .formRow-explain, .formRow-hint) {
+  color: var(--ag-detail-secondary) !important;
+}
+html.ag-classic#XF :is(.button, a.button):not(.button--cta):not(.button--icon--delete):not(.button--icon--ban):not(.button--danger):not(.button--destructive) {
+  background: var(--ag-detail-accent-bg) !important;
+  color: var(--ag-detail-accent) !important;
+  border: 1px solid transparent !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  padding: 12px 20px !important;
+}
+html.ag-classic#XF :is(.button, a.button):not(.button--danger):not(.button--destructive):not(.button--icon--delete):not(.button--icon--ban):not(:disabled):hover {
+  background: rgba(80, 205, 137, .19) !important;
+  color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .button--cta {
+  background: var(--ag-detail-accent) !important;
+  color: #151521 !important;
+  border-color: var(--ag-detail-accent) !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .button--cta:not(:disabled):hover {
+  background: #73dba0 !important;
+  color: #151521 !important;
+}
+/* Compact icon-only and attached buttons keep their established size. */
+html.ag-classic#XF :is(.button--iconOnly, .buttonGroup .button, .button--splitTrigger) {
+  padding: 8px 11px !important;
+}
+html.ag-classic#XF :is(.button:disabled, .button.is-disabled, .button[aria-disabled="true"]) {
+  opacity: .60 !important;
+}
+html.ag-classic#XF .buttonGroup .button:not(:last-child) {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+html.ag-classic#XF .buttonGroup .button:not(:first-child) {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+
+/* Froala / XF rich-text editor. No content replacement or tool manipulation. */
+html.ag-classic#XF :is(.fr-box, .fr-toolbar, .fr-wrapper, .fr-popup, .fr-dropdown-menu, .fr-more-toolbar, .fr-modal-wrapper, .fr-second-toolbar) {
+  background-color: var(--ag-detail-surface) !important;
+  color: var(--ag-detail-text) !important;
+  border-color: var(--ag-detail-line) !important;
+  box-shadow: none !important;
+}
+html.ag-classic#XF .fr-box.fr-basic {
+  border: 1px solid var(--ag-detail-line) !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .fr-box.fr-basic:focus-within {
+  border-color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .fr-box .fr-toolbar.fr-top {
+  border-bottom: 1px dashed var(--ag-detail-line) !important;
+}
+html.ag-classic#XF :is(.fr-btn-grp, .fr-separator, .fr-command.fr-btn) {
+  border-color: var(--ag-detail-line) !important;
+}
+html.ag-classic#XF .fr-wrapper .fr-element {
+  color: var(--ag-detail-text) !important;
+  background-color: var(--ag-detail-inset) !important;
+}
+html.ag-classic#XF :is(.fr-placeholder, .fr-command.fr-btn, .fr-dropdown-list a) {
+  color: var(--ag-detail-muted) !important;
+}
+html.ag-classic#XF .fr-command.fr-btn svg path {
+  fill: currentColor !important;
+}
+html.ag-classic#XF .fr-command.fr-btn:is(:hover, .fr-active) {
+  color: var(--ag-detail-accent) !important;
+  background-color: var(--ag-detail-accent-bg) !important;
+}
+html.ag-classic#XF .fr-command.fr-btn:focus-visible {
+  outline: 2px solid var(--ag-detail-accent) !important;
+  outline-offset: -2px !important;
+}
+html.ag-classic#XF :is(.fr-popup .fr-input-line input, .fr-popup .fr-input-line textarea) {
+  color: var(--ag-detail-muted) !important;
+  background: var(--ag-detail-inset) !important;
+  border-color: var(--ag-detail-line) !important;
+}
+
+/* Pagination, menus, tooltips and in-page dialogs. Their open/closed state,
+   positioning, stack levels, and interactive behaviour are deliberately untouched. */
+html.ag-classic#XF :is(.pageNav-page, .pageNav-jump, .pageNavSimple-el) {
+  border-color: transparent !important;
+  color: var(--ag-detail-accent) !important;
+  background: var(--ag-detail-accent-bg) !important;
+  box-shadow: none !important;
+  border-radius: 12px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+html.ag-classic#XF :is(.pageNav-page, .pageNav-jump, .pageNavSimple-el) > a {
+  color: inherit !important;
+}
+html.ag-classic#XF :is(.pageNav-page--current, .pageNavSimple-el--current) {
+  background: var(--ag-detail-accent) !important;
+  color: var(--ag-detail-bg) !important;
+}
+html.ag-classic#XF :is(.pageNav-page, .pageNav-jump, .pageNavSimple-el):hover {
+  box-shadow: inset 0 0 0 1px var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF :is(.pageNav-jump, .pageNavSimple-el):is(:disabled, .is-disabled, [aria-disabled="true"]) {
+  opacity: .55 !important;
+}
+
+html.ag-classic#XF .menu-content {
+  color: var(--ag-detail-secondary) !important;
+  background: var(--ag-detail-surface) !important;
+  border-color: var(--ag-detail-line) !important;
+  padding: 10px !important;
+  font-size: 13px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.25) !important;
+}
+html.ag-classic#XF :is(.menu-row, .menu-linkRow, .menu-footer, .menu-header, .menu-separator, .menu-scroller, .menu-tabHeader) {
+  background-color: transparent !important;
+  border-color: var(--ag-detail-line) !important;
+  color: var(--ag-detail-muted) !important;
+}
+html.ag-classic#XF .menu-header {
+  color: var(--ag-detail-text) !important;
+  font-weight: 600 !important;
+}
+html.ag-classic#XF :is(.menu-linkRow, .menu-row--clickable, .menu-row--highlighted):is(:hover, .is-selected) {
+  background-color: var(--ag-detail-accent-bg) !important;
+  color: var(--ag-detail-accent) !important;
+  border-radius: 8px !important;
+}
+html.ag-classic#XF .menu-arrow {
+  border-bottom-color: var(--ag-detail-surface) !important;
+}
+html.ag-classic#XF .tooltip-content {
+  background: var(--ag-detail-surface) !important;
+  color: var(--ag-detail-muted) !important;
+  border-color: var(--ag-detail-line) !important;
+}
+
+html.ag-classic#XF .overlay {
+  background: var(--ag-detail-bg) !important;
+  border-color: var(--ag-detail-line) !important;
+  color: var(--ag-detail-text) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 5px 15px rgba(0,0,0,.4) !important;
+}
+html.ag-classic#XF .overlay-title {
+  background-color: var(--ag-detail-surface) !important;
+  color: var(--ag-detail-text) !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  border-color: var(--ag-detail-line) !important;
+  border-radius: 11px 11px 0 0 !important;
+}
+html.ag-classic#XF :is(.overlay-content, .overlay-container .block-container, .overlay-container .block-body, .overlay-container .block-footer) {
+  background-color: var(--ag-detail-surface) !important;
+  color: var(--ag-detail-text) !important;
+  border-color: var(--ag-detail-line) !important;
+}
+html.ag-classic#XF .overlay .overlay-titleCloser {
+  color: var(--ag-detail-muted) !important;
+}
+html.ag-classic#XF .overlay .overlay-titleCloser:hover {
+  color: var(--ag-detail-accent) !important;
+}
+
+/* Colour only the normal notice shell; errors, warnings and authentication
+   notices are left to XenForo's semantic presentation. */
+html.ag-classic#XF .blockMessage--none {
+  color: var(--ag-detail-secondary) !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+html.ag-classic#XF .js-threadStatusField .blockMessage:not(.blockMessage--error):not(.blockMessage--warning) {
+  background: var(--ag-detail-inset) !important;
+  border-color: var(--ag-detail-line) !important;
+  color: var(--ag-detail-muted) !important;
+  border-radius: 12px !important;
+}
+/* Preserve thread label categories exactly; the list variant is styled in
+   components.css. Existing generated icons, links and status text stay intact. */
+html.ag-classic#XF .p-title-value .label {
+  font-size: 80% !important;
+  font-weight: 500 !important;
+  border-radius: 4px !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  padding: 3px 6px !important;
+}
+html.ag-classic#XF .p-title-value .label--important { background: #b20000 !important; color: #fff !important; border-color: #e50000 !important; }
+html.ag-classic#XF .p-title-value :is(.label--information, .label--rules) { background: #4169e1 !important; color: #fff !important; border-color: #6d8ce8 !important; }
+html.ag-classic#XF .p-title-value .label--server { background: #0008e3 !important; color: #fff !important; border-color: #171fff !important; }
+html.ag-classic#XF .p-title-value .label--accepted { background: #008000 !important; color: #fff !important; border-color: #00b300 !important; }
+html.ag-classic#XF .p-title-value .label--denied { background: #e20000 !important; color: #fff !important; border-color: #ff1616 !important; }
+html.ag-classic#XF .p-title-value .label--approved { background: #008000 !important; color: #fff !important; border-color: #00b300 !important; }
+html.ag-classic#XF .p-title-value .label--in_process { background: #ffcb00 !important; color: #151521 !important; border-color: #ffd533 !important; }
+html.ag-classic#XF .p-title-value .label--in_control_by_head_moderation { background: #ccf9c8 !important; color: #151521 !important; border-color: #ccf9c8 !important; }
+html.ag-classic#XF .p-title-value .label--in_control_by_server_manager { background: #b35acf !important; color: #fff !important; border-color: #b35acf !important; }
+html.ag-classic#XF .p-title-value .label--in_control_by_administration { background: #7cc3e0 !important; color: #151521 !important; border-color: #7cc3e0 !important; }
+
+/* Let built-in XF responsive author/post controls keep their layouts. */
+@media(max-width: 650px) {
+  html.ag-classic#XF .p-body-header .p-title-value {
+    font-size: 20px !important;
+  }
+  html.ag-classic#XF .message-cell--user {
+    border-radius: 11px 11px 0 0 !important;
+    padding: 10px !important;
+  }
+  html.ag-classic#XF .message-cell--main {
+    border-radius: 0 0 11px 11px !important;
+    padding: 10px !important;
+  }
+  html.ag-classic#XF :is(input.input, textarea.input, select.input) {
+    font-size: 16px !important;
+  }
+  html.ag-classic#XF .overlay-title {
+    font-size: 20px !important;
+  }
+}
+
+/* Classic member-card geometry, reconstructed from the public archived member
+   profile 2025-12-04 (style 104). The current site retains these memberHeader
+   nodes and adds optional layout wrappers. This stylesheet renders both forms,
+   with all profile data and role/permission indicators supplied by the site. */
+html.ag-classic#XF.template-member_view :is(.p-header-inner, .p-body-inner, .p-footer-inner) {
+  max-width: 1300px !important;
+  width: 100% !important;
+}
+html.ag-classic#XF.template-member_view .block-container:has(> .block-body > .memberHeader),
+html.ag-classic#XF.template-member_view .block-body:has(> .memberHeader) {
+  background: var(--ag-detail-surface) !important;
+  color: var(--ag-detail-text) !important;
+  border-color: var(--ag-detail-line) !important;
+  border-radius: 12px !important;
+  padding: 0 !important;
+}
+html.ag-classic#XF .memberHeader {
+  --ag-member-avatar: 192px;
+  --ag-member-gutter: 212px;
+  background: var(--ag-detail-surface) !important;
+  border: 1px solid var(--ag-detail-line) !important;
+  border-radius: 12px !important;
+  min-height: var(--ag-member-gutter) !important;
+  box-shadow: none !important;
+  margin-bottom: 0 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-main {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  min-height: var(--ag-member-gutter) !important;
+  height: auto !important;
+  gap: 0 !important;
+  position: relative !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ag-detail-line-soft) !important;
+  border-radius: 11px 11px 0 0 !important;
+  background-color: #1d1d2b !important;
+  box-shadow: 0 0 20px rgba(76, 87, 125, .02) !important;
+  overflow: visible !important;
+  isolation: isolate;
+}
+/* Do not reset the actual user's background-image or chosen position. Only
+   remove the synthetic Cerberus gradient on profiles which have no banner. */
+html.ag-classic#XF .memberHeader:not(.memberHeader--withBanner) .memberHeader-main {
+  background-image: none !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-main::before {
+  background: none !important;
+}
+html.ag-classic#XF .memberHeader--withBanner .memberHeader-main {
+  min-height: 250px !important;
+  background-position-x: center !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-mainContent {
+  position: relative !important;
+  display: block !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+  text-align: left !important;
+  background: transparent !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-avatar {
+  position: absolute !important;
+  inset: 0 auto auto 0 !important;
+  display: block !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 10px !important;
+  width: auto !important;
+  text-align: left !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-avatar .avatar {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: var(--ag-member-avatar) !important;
+  height: var(--ag-member-avatar) !important;
+  line-height: var(--ag-member-avatar) !important;
+  font-size: calc(var(--ag-member-avatar) * .60) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6.5px 19.5px 6.5px rgba(0,0,0,.075) !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-avatar .avatar img {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 3px !important;
+  background-color: var(--ag-detail-surface) !important;
+  border-radius: 12px !important;
+  object-fit: cover !important;
+}
+html.ag-classic#XF .message-avatar .avatar,
+html.ag-classic#XF .message-avatar .avatar img {
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .memberHeader :is(.memberHeader-content, .memberHeader-content--info) {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 10px 10px 10px var(--ag-member-gutter) !important;
+  color: var(--ag-detail-text) !important;
+  border-color: var(--ag-detail-line-soft) !important;
+  border-radius: 0 0 11px 11px !important;
+  background: var(--ag-detail-surface) !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-main .memberHeader-content--info {
+  display: block !important;
+  background: transparent !important;
+  border: 0 !important;
+  min-width: 0 !important;
+  text-align: left !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-name {
+  font-family: var(--ag-font, Poppins, "Helvetica Neue", Helvetica, Arial, sans-serif) !important;
+  font-size: 24px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+  margin: -.15em 0 0 !important;
+  padding: 0 !important;
+  color: var(--ag-detail-text) !important;
+  text-align: left !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-name :is(.username, [class*="username--style"]) {
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  letter-spacing: inherit !important;
+}
+html.ag-classic#XF .memberHeader--withBanner .memberHeader-name .username {
+  text-shadow: -1px -1px #000, 1px -1px #000, -1px 1px #000, 1px 1px #000 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-banners:not(.u-hidden):not([hidden]):not(:empty) {
+  margin: 3px 0 0 !important;
+  gap: 3px 6px !important;
+  justify-content: flex-start !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-blurbContainer:not(.u-hidden):not([hidden]) {
+  display: block !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+html.ag-classic#XF .memberHeader--withBanner .memberHeader-blurbContainer:not(.u-hidden):not([hidden]) {
+  background-color: rgba(0,0,0,.4) !important;
+  border-radius: 4px !important;
+  padding: 6px !important;
+  margin: 6px 0 0 !important;
+  color: #fff !important;
+  text-shadow: 0 0 1px #000 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-blurb {
+  margin: 3px 0 0 !important;
+  padding: 0 !important;
+  color: var(--ag-detail-muted) !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  text-align: left !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-blurbContainer .memberHeader-blurb:first-child {
+  margin-top: 0 !important;
+}
+html.ag-classic#XF .memberHeader--withBanner .memberHeader-blurbContainer .memberHeader-blurb {
+  color: white !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-blurb .pairs {
+  display: block !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-blurb .pairs :is(dt,dd) {
+  display: inline !important;
+  float: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+/* Keep the actual user, timestamps and links accessible; don't recreate
+   profile data from the archive or make a currently restricted action active. */
+html.ag-classic#XF .memberHeader--withBanner .memberHeader-blurbContainer .memberHeader-blurb :is(.pairs dt,a:not(.username)) {
+  color: #ccc !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-separator {
+  margin: 10px 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--ag-detail-line-soft) !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-stats {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  font-size: 17px !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-stats .pairJustifier {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: space-between !important;
+  gap: 5px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-stats .pairs {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex: 1 1 100px !important;
+  min-width: 100px !important;
+  min-height: 0 !important;
+  padding: 5px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  text-align: center !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-stats .pairs dt {
+  color: var(--ag-detail-secondary) !important;
+  font-size: 80% !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-stats .pairs dd {
+  color: var(--ag-detail-text) !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+html.ag-classic#XF .memberHeader .memberHeader-stats .pairs dd a {
+  color: inherit !important;
+}
+
+/* The new site's optional wrappers are applied dynamically. Render them in the
+   classic reading order without reparenting their controls or moving any
+   content out of the verified site response. */
+html.ag-classic#XF .memberHeader .guard-crm-profile-identity:not(.u-hidden):not([hidden]) {
+  display: grid !important;
+  grid-template-columns: var(--ag-member-gutter) minmax(0,1fr) !important;
+  gap: 0 !important;
+  align-items: start !important;
+  text-align: left !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-identity .memberHeader-avatar {
+  grid-column: 1 !important;
+  position: static !important;
+  justify-self: start !important;
+  align-self: start !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-identityText {
+  grid-column: 2 !important;
+  display: block !important;
+  padding: 10px 10px 0 0 !important;
+  min-width: 0 !important;
+  text-align: left !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-summary {
+  background: transparent !important;
+  border: 0 !important;
+  align-items: flex-start !important;
+  padding: 0 10px 10px var(--ag-member-gutter) !important;
+  justify-content: start !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-summary .featuredBadges {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  justify-content: start !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-summary>.memberHeader-blurb:not(:empty) {
+  color: var(--ag-detail-muted) !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-controls {
+  position: relative !important;
+  background: transparent !important;
+  flex-wrap: wrap !important;
+  flex-direction: row !important;
+  justify-content: flex-end !important;
+  padding: 6px 10px !important;
+  gap: 4px !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-metaGroup,
+html.ag-classic#XF .memberHeader .guard-crm-profile-controls>[data-guard-profile-meta="activity"] {
+  height: auto !important;
+  background: rgba(0,0,0,.4) !important;
+  border-radius: 4px !important;
+  border: 0 !important;
+  margin: 0 !important;
+}
+html.ag-classic#XF .memberHeader .guard-crm-profile-controls [data-guard-profile-meta] .pairs {
+  font-size: 12px !important;
+  padding: 4px 8px !important;
+  min-height: 0 !important;
+}
+html.ag-classic#XF .memberHeader .guard-profile-actions {
+  background: var(--ag-detail-surface) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  padding: 8px 10px 8px var(--ag-member-gutter) !important;
+  gap: 5px !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+html.ag-classic#XF .memberHeader .guard-profile-actions :is(.button,.buttonGroup-buttonWrapper) {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+html.ag-classic#XF .memberHeader .guard-profile-actions .button:not(.button--danger):not(.button--destructive):not(.button--icon--delete):not(.button--icon--ban) {
+  min-height: 0 !important;
+  padding: 9px 14px !important;
+  border-radius: 12px !important;
+  background: var(--ag-detail-accent-bg) !important;
+  color: var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .memberHeader .guard-profile-actions .button:not(:disabled):hover {
+  box-shadow: inset 0 0 0 1px var(--ag-detail-accent) !important;
+}
+html.ag-classic#XF .memberHeader .guard-profile-actions + .memberHeader-content {
+  border: 0 !important;
+  padding: 8px 10px 10px var(--ag-member-gutter) !important;
+}
+html.ag-classic#XF .memberHeader .guard-profile-actions + .memberHeader-content .memberHeader-stats {
+  padding: 0 !important;
+}
+
+/* Old profile tabs were simple text and a green active underline, not pills.
+   Horizontal-scrolling state and overflow navigation remain native. */
+html.ag-classic#XF .block-tabHeader--memberTabs {
+  background: var(--ag-detail-surface) !important;
+  border: 0 !important;
+  border-radius: 12px 12px 0 0 !important;
+  margin: 0 0 10px !important;
+  padding: 0 3px !important;
+  box-shadow: none !important;
+}
+html.ag-classic#XF .block-tabHeader--memberTabs .hScroller-scroll {
+  background: transparent !important;
+  gap: 0 !important;
+}
+html.ag-classic#XF .block-tabHeader--memberTabs .tabs-tab {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: var(--ag-detail-muted) !important;
+  margin: 0 12px !important;
+  padding: 15px 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  line-height: 1.4 !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+html.ag-classic#XF .block-tabHeader--memberTabs .tabs-tab:is(.is-active,[aria-selected="true"],:hover) {
+  color: var(--ag-detail-accent) !important;
+  background: transparent !important;
+  border-bottom-color: var(--ag-detail-accent) !important;
+  box-shadow: none !important;
+}
+html.ag-classic#XF .block-tabHeader--memberTabs .hScroller-action {
+  color: var(--ag-detail-accent) !important;
+  background-color: var(--ag-detail-surface) !important;
+}
+
+/* Historic member preview: 450px shell, square-rounded 96px avatar, restrained
+   dark surfaces. The old popover itself is not in the archive; sizing/colors
+   come from its archived shell CSS. Native clipping and open/close state stay. */
+html.ag-classic#XF .tooltip.tooltip--member {
+  width: 450px !important;
+  max-width: calc(100vw - 10px) !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .tooltip--member .tooltip-content {
+  text-align: left !important;
+  color: var(--ag-detail-secondary) !important;
+  background: var(--ag-detail-surface) !important;
+  border: 1px solid var(--ag-detail-line) !important;
+  padding: 6px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 50px rgba(82,63,105,.15) !important;
+}
+html.ag-classic#XF .memberTooltip {
+  color: var(--ag-detail-secondary) !important;
+  background: var(--ag-detail-surface) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-header {
+  display: grid !important;
+  grid-template-columns: 96px minmax(0,1fr) !important;
+  align-items: start !important;
+  gap: 4px 10px !important;
+  color: var(--ag-detail-text) !important;
+  min-height: 116px !important;
+  padding: 10px !important;
+  background-color: var(--ag-detail-inset) !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-header::before {
+  background: rgba(0,0,0,.25) !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-avatar .avatar {
+  width: 96px !important;
+  height: 96px !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-avatar .avatar img {
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-name {
+  color: var(--ag-detail-text) !important;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-blurb,
+html.ag-classic#XF .memberTooltip .guard-crm-member-facts :is(dt,dd) {
+  color: var(--ag-detail-muted) !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+html.ag-classic#XF .memberTooltip .guard-crm-member-facts {
+  padding: 5px 10px !important;
+  gap: 3px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-info {
+  background: transparent !important;
+  padding: 7px 10px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-stats .pairJustifier {
+  border-color: var(--ag-detail-line-soft) !important;
+  gap: 3px !important;
+  padding-top: 8px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-stats .pairs {
+  flex-direction: column !important;
+  border: 0 !important;
+  padding: 0 5px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-stats .pairs dt {
+  color: var(--ag-detail-secondary) !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-stats .pairs dd {
+  color: var(--ag-detail-text) !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-actions {
+  border-color: var(--ag-detail-line-soft) !important;
+  padding: 6px 5px 0 !important;
+  gap: 5px !important;
+}
+html.ag-classic#XF .memberTooltip .memberTooltip-actions .button:not(.button--danger):not(.button--destructive):not(.button--icon--delete):not(.button--icon--ban) {
+  background: var(--ag-detail-accent-bg) !important;
+  color: var(--ag-detail-accent) !important;
+  border-radius: 12px !important;
+  min-height: 0 !important;
+  padding: 7px 10px !important;
+}
+
+/* Existing authenticated user's account popover: use the archival XF wide menu
+   (350px) and compact two-column link style. The control identities, rights,
+   logout and avatar-change actions remain untouched. No sign-in is performed. */
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) {
+  width: 350px !important;
+  max-width: calc(100vw - 10px) !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .menu-tabHeader {
+  color: #5e6278 !important;
+  border-bottom: 1px solid var(--ag-detail-line) !important;
+  background: var(--ag-detail-surface) !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .menu-tabHeader .tabs-tab {
+  background: transparent !important;
+  color: #8d8d9e !important;
+  padding: 10px 12px !important;
+  min-height: 0 !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid transparent !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .menu-tabHeader .tabs-tab.is-active {
+  color: var(--ag-detail-accent) !important;
+  border-bottom-color: var(--ag-detail-accent) !important;
+  background: transparent !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .guard-account-identity {
+  background: var(--ag-detail-inset) !important;
+  border-radius: 12px !important;
+  padding: 10px !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .guard-account-identity>.guard-account-art {
+  background-color: var(--ag-detail-inset) !important;
+  opacity: .20 !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .avatarWrapper .avatar,
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .avatarWrapper .avatar img {
+  width: 48px !important;
+  height: 48px !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .contentRow-header {
+  color: var(--ag-detail-text) !important;
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+  font-weight: 600 !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .contentRow-lesser {
+  color: var(--ag-detail-muted) !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .listColumns {
+  grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  gap: 2px 6px !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .listColumns .menu-linkRow:not([data-guard-account-icon="logout"]) {
+  color: var(--ag-detail-secondary) !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  min-height: 0 !important;
+  padding: 6px 8px !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  font-weight: 400 !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .listColumns .menu-linkRow:not([data-guard-account-icon="logout"]):hover {
+  color: var(--ag-detail-accent) !important;
+  background: var(--ag-detail-inset) !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .menu-separator {
+  background: var(--ag-detail-line-soft) !important;
+  border: 0 !important;
+  margin: 4px 7.5px !important;
+}
+html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .guard-account-status-controls .button {
+  background: var(--ag-detail-accent-bg) !important;
+  color: var(--ag-detail-accent) !important;
+}
+
+/* Exact classic member breakpoints: medium profile 96px at <991, stacked
+   profile at <=480. This avoids overflow on narrow windows or long names. */
+@media(max-width: 990px) {
+  html.ag-classic#XF .memberHeader {
+    --ag-member-avatar: 96px;
+    --ag-member-gutter: 116px;
+  }
+}
+@media(max-width: 480px) {
+  html.ag-classic#XF .memberHeader {
+    --ag-member-gutter: 10px;
+    min-height: 0 !important;
+  }
+  html.ag-classic#XF .memberHeader .memberHeader-avatar {
+    position: static !important;
+    inset: auto !important;
+    margin: 0 auto !important;
+    padding: 10px 10px 0 !important;
+    text-align: center !important;
+  }
+  html.ag-classic#XF .memberHeader .memberHeader-content--info,
+  html.ag-classic#XF .memberHeader .memberHeader-name,
+  html.ag-classic#XF .memberHeader .memberHeader-blurb,
+  html.ag-classic#XF .memberHeader .guard-crm-profile-identityText,
+  html.ag-classic#XF .memberHeader .guard-crm-profile-summary>.memberHeader-blurb:not(:empty) {
+    text-align: center !important;
+  }
+  html.ag-classic#XF .memberHeader .memberHeader-main .memberHeader-content--info {
+    display: flex !important;
+    flex-direction: column !important;
+    padding-top: 0 !important;
+  }
+  html.ag-classic#XF .memberHeader .memberHeader-name {
+    margin-top: 0 !important;
+  }
+  html.ag-classic#XF .memberHeader .memberHeader-banners:not(:empty),
+  html.ag-classic#XF .memberHeader .guard-profile-actions,
+  html.ag-classic#XF .memberHeader .guard-crm-profile-controls {
+    justify-content: center !important;
+  }
+  html.ag-classic#XF .memberHeader .guard-crm-profile-identity:not(.u-hidden):not([hidden]) {
+    grid-template-columns: minmax(0,1fr) !important;
+    justify-items: center !important;
+  }
+  html.ag-classic#XF .memberHeader .guard-crm-profile-identity .memberHeader-avatar {
+    grid-column: 1 !important;
+    justify-self: center !important;
+  }
+  html.ag-classic#XF .memberHeader .guard-crm-profile-identityText {
+    grid-column: 1 !important;
+    padding: 6px 10px !important;
+  }
+  html.ag-classic#XF .memberHeader .guard-crm-profile-summary {
+    align-items: center !important;
+    padding: 6px 10px !important;
+  }
+  html.ag-classic#XF .memberTooltip .memberTooltip-header {
+    grid-template-columns: 64px minmax(0,1fr) !important;
+    min-height: 84px !important;
+  }
+  html.ag-classic#XF .memberTooltip .memberTooltip-avatar .avatar {
+    width: 64px !important;
+    height: 64px !important;
+  }
+  html.ag-classic#XF .menu:is(.menu--account,[data-guard-chrome="account"]) .listColumns {
+    grid-template-columns: minmax(0,1fr) !important;
+  }
+}
+
+/* 1.0.3: classic profile geometry, modern dynamic wrappers. */
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent:has(.guard-crm-profile-identity) {
+  position:relative!important;display:block!important;margin:0!important;padding:0!important;min-height:0!important;width:100%!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-content--info:has(.guard-crm-profile-identity) {
+  display:block!important;position:static!important;padding:0!important;margin:0!important;gap:0!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-identity {
+  display:block!important;position:static!important;padding:0 10px 0 var(--ag-member-gutter)!important;min-height:0!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-identity .memberHeader-avatar {
+  position:absolute!important;inset:0 auto auto 0!important;margin:0!important;padding:10px!important;z-index:2!important;align-self:start!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-avatar .avatar,
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-avatar .avatar img {
+  border-radius:12px!important;clip-path:none!important;mask:none!important;overflow:hidden!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-identityText {
+  padding:0!important;margin:0!important;min-height:0!important;max-width:none!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-main>.memberHeader-mainContent {order:1!important;}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-main>.guard-crm-profile-controls {order:2!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-summary {
+  display:flex!important;flex-direction:column!important;gap:3px!important;padding:3px 10px 0 var(--ag-member-gutter)!important;margin:0!important;min-height:0!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls:not([hidden]):not(.u-hidden) {
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;width:auto!important;min-height:0!important;margin:3px 10px 6px var(--ag-member-gutter)!important;padding:6px!important;background:rgba(0,0,0,.4)!important;border-radius:4px!important;gap:3px!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader:not(.memberHeader--withBanner) .guard-crm-profile-controls {background:transparent!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-metaGroup,
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls>[data-guard-profile-meta] {
+  background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important;min-height:0!important;max-width:100%!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls [data-guard-profile-meta] .pairs {display:inline!important;padding:0!important;font-size:13px!important;line-height:1.4!important;min-height:0!important;}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-main {aspect-ratio:auto!important;height:auto!important;max-height:none!important;}
+html#XF.ag-classic.template-member_view .memberHeader--withBanner .memberHeader-main {min-height:250px!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-profile-actions {justify-content:flex-end!important;flex-wrap:wrap!important;}
+@media(min-width:481px) {
+ html#XF.ag-classic.template-member_view .memberHeader:has(.guard-crm-profile-identity)>.memberHeader-content {min-height:85px!important;}
+ html#XF.ag-classic.template-member_view .memberHeader:has(.guard-crm-profile-identity) .memberHeader-main {overflow:visible!important;}
+}
+@media(max-width:480px) {
+ html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-identity {padding:0 10px!important;text-align:center!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-identity .memberHeader-avatar {position:static!important;inset:auto!important;margin:0 auto!important;text-align:center!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-summary {padding:6px 10px!important;align-items:center!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls:not([hidden]):not(.u-hidden) {margin:3px 10px 6px!important;align-items:center!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .guard-profile-actions {justify-content:center!important;}
+}
+
+/* Restore classic inline visible metadata instead of Cerberus chips. */
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls :is(.guard-crm-profile-metaGroup,[data-guard-profile-meta]):not([hidden]):not(.u-hidden) {display:block!important;position:static!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;overflow:visible!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls [data-guard-profile-meta] .pairs {display:block!important;height:auto!important;min-height:0!important;max-width:none!important;margin:0!important;padding:0!important;line-height:1.4!important;font-size:13px!important;background:transparent!important;overflow:visible!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls [data-guard-profile-meta] .pairs > :is(dt,dd):not([hidden]):not(.u-hidden) {display:inline!important;position:static!important;inset:auto!important;float:none!important;width:auto!important;max-width:none!important;margin:0!important;padding:0!important;white-space:normal!important;overflow-wrap:anywhere!important;background:transparent!important;box-shadow:none!important;border:0!important;transform:none!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls [data-guard-profile-meta] .pairs > dd:not([hidden]):not(.u-hidden) {color:#fff!important;margin-inline-start:4px!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls [data-guard-profile-meta] .pairs::before {content:none!important;}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-avatar .avatar.avatar--l {width:var(--ag-member-avatar)!important;height:var(--ag-member-avatar)!important;min-width:var(--ag-member-avatar)!important;min-height:var(--ag-member-avatar)!important;max-width:var(--ag-member-avatar)!important;max-height:var(--ag-member-avatar)!important;border-radius:12px!important;}
+
+/* 1.0.4: one profile gutter, with all text in the same column. */
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent:has(.guard-crm-profile-identity) {
+  box-sizing:border-box!important;position:relative!important;display:block!important;padding:0 10px 0 var(--ag-member-gutter)!important;gap:0!important;margin:0!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent :is(.memberHeader-content--info,.guard-crm-profile-identity,.guard-crm-profile-identityText,.guard-crm-profile-summary):not([hidden]):not(.u-hidden) {
+ display:block!important;position:static!important;padding:0!important;margin:0!important;grid-template-columns:none!important;grid-column:auto!important;grid-row:auto!important;transform:none!important;gap:0!important;width:auto!important;min-width:0!important;max-width:none!important;text-align:left!important;align-self:stretch!important;justify-self:start!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent :is(.memberHeader-name,.memberHeader-nameWrapper,.memberHeader-banners):not([hidden]):not(.u-hidden) {margin-inline:0!important;padding-inline:0!important;text-align:left!important;justify-content:flex-start!important;align-self:start!important;}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent .memberHeader-avatar {position:absolute!important;inset:0 auto auto 0!important;margin:0!important;padding:10px!important;}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent .guard-crm-profile-summary {margin-top:3px!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls:not([hidden]):not(.u-hidden) {display:block!important;position:relative!important;inset:auto!important;margin:3px 10px 6px var(--ag-member-gutter)!important;padding:6px!important;text-align:left!important;width:auto!important;max-width:none!important;min-width:0!important;}
+html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent .guard-crm-profile-controls:not([hidden]):not(.u-hidden) {margin:3px 0 6px!important;}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls :is(.guard-crm-profile-metaGroup,[data-guard-profile-meta],.pairs):not([hidden]):not(.u-hidden) {
+ display:block!important;position:static!important;inset:auto!important;float:none!important;margin:0!important;padding:0!important;width:auto!important;min-width:0!important;max-width:100%!important;text-align:left!important;justify-content:flex-start!important;justify-self:start!important;align-self:start!important;transform:none!important;overflow-wrap:anywhere!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls :is(dt,dd):not([hidden]):not(.u-hidden) {text-align:left!important;justify-content:flex-start!important;}
+@media(max-width:480px) {
+ html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent:has(.guard-crm-profile-identity){padding:0 10px!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent .memberHeader-avatar {position:static!important;inset:auto!important;margin:0 auto!important;text-align:center!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .memberHeader-mainContent :is(.memberHeader-content--info,.guard-crm-profile-identity,.guard-crm-profile-identityText,.guard-crm-profile-summary,.memberHeader-name,.memberHeader-nameWrapper,.memberHeader-banners):not([hidden]):not(.u-hidden){text-align:center!important;justify-content:center!important;}
+ html#XF.ag-classic.template-member_view .memberHeader .guard-crm-profile-controls:not([hidden]):not(.u-hidden){margin:3px 10px 6px!important;}
+}
+
+/* Native login/register cards: classic palette only, preserve all form states. */
+html#XF.ag-classic :is(.ag-auth,.overlay:has(.ag-auth)){
+ --crm-page:#151521!important;--crm-solid:#1e1e2d!important;--crm-surface:#1e1e2d!important;--crm-popover:#1e1e2d!important;--crm-floating:#252537!important;--crm-text:#fff!important;--crm-muted:#a1a5b7!important;--crm-border:#2b2b40!important;--crm-control:#252537!important;--crm-hover:#2b2b40!important;--crm-field:#1b1b29!important;--crm-field-focus:#202032!important;--crm-row-hover:rgba(80,205,137,.08)!important;--crm-link:#50cd89!important;--crm-link-hover:#78d8a4!important;--crm-brand:#50cd89!important;--crm-primary-bg:#50cd89!important;--crm-primary-text:#151521!important;--crm-primary-hover:#78d8a4!important;
+}
+html#XF.ag-classic .ag-auth-card{background:#1e1e2d!important;border-color:#2b2b40!important;border-radius:12px!important;}
+html#XF.ag-classic .ag-auth .ag-auth-tabs{background:#1b1b29!important;}
+html#XF.ag-classic .ag-auth .ag-auth-glider{background:#20352f!important;}
+html#XF.ag-classic .ag-auth .ag-auth-tab.is-active{color:#50cd89!important;}
+html#XF.ag-classic .ag-auth .ag-auth-submit:not(:disabled){background:#50cd89!important;color:#151521!important;}
+html#XF.ag-classic .ag-auth .ag-auth-submit:not(:disabled):hover{background:#78d8a4!important;}
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--joined{background:#1b1b29!important;border-color:#2b2b40!important;}
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--joined :is(.input,.inputGroup-text){background:transparent!important;border-radius:0!important;}
+html#XF.ag-classic .overlay .ag-auth-card{background:transparent!important;}
+
+/* 1.0.5: publication previews in the user's profile, author metadata first. */
+html#XF.ag-classic.template-member_view .p-body-content .contentRow-main:has(> .contentRow-minor .username):has(> .contentRow-title) {
+  display:flex!important;flex-direction:column!important;min-width:0!important;align-items:stretch!important;
+}
+html#XF.ag-classic.template-member_view .p-body-content .contentRow-main:has(> .contentRow-minor .username):has(> .contentRow-title) > .contentRow-minor {
+  order:-1!important;margin-top:0!important;margin-bottom:4px!important;
+}
+html#XF.ag-classic.template-member_view .p-body-content .contentRow-main:has(> .contentRow-minor .username):has(> .contentRow-title) > .contentRow-title {order:0!important;}
+html#XF.ag-classic.template-member_view .p-body-content .contentRow-main:has(> .contentRow-minor .username):has(> .contentRow-title) > :is(.contentRow-snippet,.contentRow-content) {order:1!important;}
+
+/* 1.0.6: remove dark translucent panels over the user's profile banner. */
+html#XF.ag-classic.template-member_view .memberHeader--withBanner .memberHeader-main :is(.memberHeader-blurbContainer,.memberHeader-blurb,.guard-crm-profile-summary,.guard-crm-profile-controls,.guard-crm-profile-metaGroup,[data-guard-profile-meta],.pairs) {
+  background:transparent!important;background-image:none!important;box-shadow:none!important;border-color:transparent!important;backdrop-filter:none!important;
+}
+html#XF.ag-classic.template-member_view .memberHeader--withBanner .memberHeader-main :is(.memberHeader-blurbContainer,.guard-crm-profile-summary,.guard-crm-profile-controls,.guard-crm-profile-metaGroup,[data-guard-profile-meta])::before,
+html#XF.ag-classic.template-member_view .memberHeader--withBanner .memberHeader-main :is(.memberHeader-blurbContainer,.guard-crm-profile-summary,.guard-crm-profile-controls,.guard-crm-profile-metaGroup,[data-guard-profile-meta])::after {
+  background:transparent!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important;
+}
+
+/* 1.0.8: classic authentication overlay: native duplicate title and focus. */
+html#XF.ag-classic .overlay:has(.ag-auth .ag-auth-tabs) .overlay-title {
+  font-size:0!important;line-height:0!important;height:0!important;min-height:0!important;
+  padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;
+}
+html#XF.ag-classic .overlay:has(.ag-auth .ag-auth-tabs) .overlay-title > :is(span,strong):not(:has(:is(button,a,input,[tabindex]))) {
+  font-size:0!important;line-height:0!important;
+}
+html#XF.ag-classic .ag-auth :is(input.input,textarea.input,select.input):not([aria-invalid='true']):not(.is-error):focus {
+  outline:2px solid #50cd89!important;outline-offset:0!important;border-color:#2b2b40!important;box-shadow:none!important;
+}
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--joined:has(.input:focus):not(:has(.input[aria-invalid='true'],.input.is-error)) {
+  outline:2px solid #50cd89!important;outline-offset:0!important;border-color:#2b2b40!important;box-shadow:none!important;
+}
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--joined:has(.input:focus) .input:not([aria-invalid='true']):not(.is-error):focus {
+  outline:none!important;box-shadow:none!important;border-color:transparent!important;
+}
+
+/* 1.0.9: Chromium renders native button-face grey when appearance is auto.
+   Keep the same authored controls as Firefox, with accessible focus states. */
+html#XF.ag-classic .p-nav .guard-crm-sidebar-toggle,
+html#XF.ag-classic .block--category .block-header .collapseTrigger {
+  -webkit-appearance:none!important;appearance:none!important;
+  background-image:none!important;box-shadow:none!important;text-shadow:none!important;
+}
+html#XF.ag-classic .p-nav .guard-crm-sidebar-toggle {
+  background:transparent!important;color:#50cd89!important;border:1px solid #2b2b40!important;border-radius:6px!important;
+}
+html#XF.ag-classic .p-nav .guard-crm-sidebar-toggle:hover {
+  background:rgba(80,205,137,.13)!important;
+}
+html#XF.ag-classic .block--category .block-header .collapseTrigger {
+  background:rgba(80,205,137,.10)!important;border:0!important;border-radius:6px!important;color:#50cd89!important;
+}
+html#XF.ag-classic .block--category .block-header .collapseTrigger:hover {
+  background:rgba(80,205,137,.20)!important;
+}
+html#XF.ag-classic :is(.p-nav .guard-crm-sidebar-toggle,.block--category .block-header .collapseTrigger):focus-visible {
+  outline:2px solid #50cd89!important;outline-offset:2px!important;
+}
+html#XF.ag-classic .ag-auth :is(button,input[type='submit'],input[type='button']) {
+  -webkit-appearance:none!important;appearance:none!important;
+}
+
+
+
+/* 1.0.12: date alignment, native CAPTCHA field, consistent consent-row start. */
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--auto:has([name="dob_month"]):has([name="dob_day"]):has([name="dob_year"]) > :is([name="dob_month"],[name="dob_day"],[name="dob_year"]) {
+  flex:1 1 0%!important;width:0!important;min-width:0!important;border-radius:12px!important;box-sizing:border-box!important;
+}
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--auto:has([name="dob_month"]) > [name="dob_month"] {flex:1.2 1 0%!important;}
+html#XF.ag-classic .ag-auth .inputGroup.inputGroup--auto:has([name="dob_month"]):has([name="dob_day"]):has([name="dob_year"]) {gap:8px!important;}
+/* The registration newsletter uses a list indent; offset its whole list, not the input or icon. */
+html#XF.ag-classic .ag-auth form:has([name="dob_month"]) .inputChoices:has(input[type="checkbox"]) {
+  background:transparent!important;box-shadow:none!important;border-color:transparent!important;margin-inline-start:-1.5em!important;
+}
+html#XF.ag-classic .p-header .p-nav-opposite button.p-navgroup-link:not([hidden]) {
+  -webkit-appearance:none!important;appearance:none!important;background-image:none!important;box-shadow:none!important;
+}

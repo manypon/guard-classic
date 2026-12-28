@@ -1,0 +1,24 @@
+/* Native Cerberus seasonal effects.
+   Do not set canvas visibility/display or header pseudo-element content: the
+   forum supplies its own animation, privacy-free local preferences, reduced
+   motion, input/overlay pause, print rules, and garland assets.
+   Only color the existing toggle consistently with the classic toolbar. */
+html#XF.ag-classic .p-header .p-account > .ny-effectToggle:not([hidden])[aria-pressed="false"] {
+  color: var(--agc-layout-muted, #8d8d9e) !important;
+}
+html#XF.ag-classic .p-header .p-account > .ny-effectToggle:not([hidden])[aria-pressed="true"] {
+  color: var(--agc-layout-accent, #50cd89) !important;
+  border-color: var(--agc-layout-accent, #50cd89) !important;
+  background-color: rgba(80, 205, 137, .13) !important;
+}
+html#XF.ag-classic .p-header .p-account > .ny-effectToggle:not([hidden])[aria-pressed="true"]::before {
+  background-color: currentColor !important;
+}
+html#XF.ag-classic .p-header .p-account > .ny-effectToggle:not([hidden]):focus-visible {
+  outline: 2px solid var(--agc-layout-accent, #50cd89) !important;
+  outline-offset: 2px !important;
+}
+html#XF.ag-classic .p-header .p-account > .ny-effectToggle:disabled {
+  opacity: .45 !important;
+  cursor: default !important;
+}

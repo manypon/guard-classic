@@ -1,0 +1,789 @@
+/* Arizona Guard Classic — local page shell. Every override is scoped to the enabled class.
+   Dimensions and palette are reconstructed from the public 2026-02-04 archive.
+   Important declarations deliberately win against the live site's important layer. */
+html.ag-classic {
+  --agc-layout-bg: #151521 !important;
+  --agc-layout-panel: #1e1e2d !important;
+  --agc-layout-border: #2b2b40 !important;
+  --agc-layout-fg: #fff !important;
+  --agc-layout-muted: #8d8d9e !important;
+  --agc-layout-nav: #5e6278 !important;
+  --agc-layout-accent: #50cd89 !important;
+  --crm-sidebar-width: 0px !important;
+  background: #151521 !important;
+  color-scheme: dark !important;
+}
+html.ag-classic body,
+html.ag-classic .p-pageWrapper {
+  background: var(--agc-layout-bg) !important;
+  background-image: none !important;
+  min-width: 0 !important;
+}
+html.ag-classic .p-pageWrapper {
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html.ag-classic :is(.p-header,.p-body,.p-footer,.p-sectionLinks,.p-staffBar) {
+  margin-inline: 0 !important;
+  transition: none !important;
+}
+html.ag-classic :is(.p-header-inner,.p-body-inner,.p-nav-inner,.p-sectionLinks-inner,.p-footer-inner,.p-staffBar-inner) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 1300px !important;
+  margin-inline: auto !important;
+  padding-inline: max(10px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-right)) !important;
+}
+/* The old horizontal header: full-size logo and actual account controls. */
+html.ag-classic .p-header {
+  display: block !important;
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 10px 0 !important;
+  color: var(--agc-layout-muted) !important;
+  background: var(--agc-layout-bg) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: 405 !important;
+  overflow: visible !important;
+  transform: none !important;
+}
+html.ag-classic .p-header-inner {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding-block: 0 !important;
+  background: transparent !important;
+}
+html.ag-classic .p-header .p-header-content {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 8px 12px !important;
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 6px 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+html.ag-classic .p-header-content > .p-header-logo {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  position: static !important;
+  inset: auto !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  max-width: 180px !important;
+  margin: 0 auto 0 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  z-index: auto !important;
+}
+html.ag-classic .p-header-logo > a,
+html.ag-classic .p-nav-smallLogo > a,
+html.ag-classic .p-header-logo picture,
+html.ag-classic .p-nav-smallLogo picture {
+  display: flex !important;
+  align-items: center !important;
+  position: static !important;
+  opacity: 1 !important;
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  transform: none !important;
+  overflow: visible !important;
+  pointer-events: auto !important;
+}
+html.ag-classic .p-header-logo > a::after,
+html.ag-classic .p-nav-smallLogo > a::after {
+  content: none !important;
+  display: none !important;
+}
+/* Native site logo, styled locally. The underlying real link is untouched. */
+html.ag-classic :is(.p-header-logo,.p-nav-smallLogo) img {
+  /* Preserve the native site logo in the public build. */
+  width: 180px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 68px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+  filter: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  position: static !important;
+}
+html.ag-classic .p-header-content > :is(.p-nav-smallLogo,.p-nav-menuTrigger) {
+  display: none !important;
+}
+html.ag-classic .p-header-content > .p-nav-opposite {
+  display: flex !important;
+  flex: 0 1 auto !important;
+  flex-flow: row wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 0 !important;
+  position: relative !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-header .p-nav-opposite :is(.p-account,.p-discovery) {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-header .p-nav-opposite .p-navgroup-link:not([hidden]) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 40px !important;
+  max-width: 150px !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  max-height: 40px !important;
+  padding: 8px 10px !important;
+  margin: 0 0 0 10px !important;
+  border: 1px solid var(--agc-layout-border) !important;
+  border-radius: 6px !important;
+  color: var(--agc-layout-accent) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+html.ag-classic .p-header .p-navgroup-link:not([hidden]):hover,
+html.ag-classic .p-header .p-navgroup-link:not([hidden]):focus-visible {
+  color: #78d8a4 !important;
+  background: #1b1b29 !important;
+  text-decoration: none !important;
+}
+html.ag-classic .p-header .p-navgroup-link.is-menuOpen {
+  background: var(--agc-layout-accent) !important;
+  color: #151521 !important;
+}
+html.ag-classic .p-header .p-navgroup-link::before,
+html.ag-classic .p-header .p-navgroup-link i,
+html.ag-classic .p-header .p-navgroup-link i svg {
+  color: currentColor !important;
+  fill: currentColor !important;
+}
+html.ag-classic .p-header .p-navgroup-link::before {
+  background-color: currentColor !important;
+  margin: 0 !important;
+}
+/* The current theme normally suppresses this duplicate desktop shortcut and does
+   not give its generic mask enough geometry. Keep a working, legible lightning
+   shortcut for compact headers; desktop has the real "Что нового?" tab below. */
+html.ag-classic .p-header .p-nav-opposite .p-navgroup-link--whatsnew:not([hidden])::before {
+  content: "" !important;
+  display: block !important;
+  flex: 0 0 16px !important;
+  width: 16px !important;
+  height: 16px !important;
+  background-color: currentColor !important;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M13.5 2 4 14h6.5L9 22l11-13h-7z'/%3E%3C/svg%3E") center / contain no-repeat !important;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M13.5 2 4 14h6.5L9 22l11-13h-7z'/%3E%3C/svg%3E") center / contain no-repeat !important;
+}
+html.ag-classic .p-header .p-nav-opposite .p-navgroup-link--whatsnew .p-navgroup-linkText { display: none !important; }
+@media (min-width: 800px) {
+  html.ag-classic:has(.p-nav-list a[data-nav-id="whatsNew"]) .p-header .p-nav-opposite .p-navgroup-link--whatsnew { display: none !important; }
+}
+html.ag-classic .p-header .p-navgroup-link--search .p-navgroup-linkText { display: none !important; }
+html.ag-classic .p-header .p-navgroup-link--user .avatar {
+  display: inline-block !important;
+  width: 30px !important;
+  height: 30px !important;
+  flex: 0 0 30px !important;
+  margin: 0 !important;
+}
+html.ag-classic .p-header .p-nav-opposite .p-navgroup-link--user:not([hidden]):has(.avatar) {
+  width: 40px !important;
+  min-width: 40px !important;
+  padding: 3px !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-header .p-navgroup-link--user:has(.avatar)::before { display: none !important; }
+/* Keep the current forum’s native snow and garland. The category trim is not part of the classic design. */
+html.ag-classic .block--category > .block-container::before { content: none !important; display: none !important; }
+
+/* The left navigation becomes a horizontal tab strip, with live menu anchors intact. */
+html.ag-classic .p-navSticky,
+html.ag-classic .p-navSticky.is-sticky,
+html.ag-classic .p-navSticky.is-stuck {
+  display: block !important;
+  flex: 0 0 auto !important;
+  position: sticky !important;
+  inset: 0 auto auto auto !important;
+  width: 100% !important;
+  min-height: 75px !important;
+  height: auto !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+  contain: none !important;
+  content-visibility: visible !important;
+  clip-path: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: 400 !important;
+  background: var(--agc-layout-bg) !important;
+  transform: none !important;
+}
+html.ag-classic .p-navSticky .p-nav {
+  display: block !important;
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 75px !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 15px 0 !important;
+  border: 0 !important;
+  border-block: 1px solid var(--agc-layout-border) !important;
+  background: var(--agc-layout-bg) !important;
+  color: var(--agc-layout-accent) !important;
+  box-shadow: none !important;
+  transform: none !important;
+  overflow: visible !important;
+  /* The optimized fixed sidebar uses contain:strict in production. In normal
+     horizontal flow it would size-contain this nav to its padding (30px). */
+  contain: none !important;
+  content-visibility: visible !important;
+  clip-path: none !important;
+  mask-image: none !important;
+}
+html.ag-classic .p-nav .p-nav-inner {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  height: auto !important;
+  min-height: 43px !important;
+  max-height: none !important;
+  padding-block: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+  contain: none !important;
+  clip-path: none !important;
+}
+html.ag-classic .p-nav .p-nav-scroller,
+html.ag-classic .p-nav .p-nav-scroller .hScroller-scroll {
+  display: block !important;
+  flex: 1 1 auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 43px !important;
+  max-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  contain: none !important;
+  clip-path: none !important;
+  mask-image: none !important;
+  transform: none !important;
+  white-space: normal !important;
+}
+html.ag-classic .p-nav .p-nav-list {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: auto !important;
+  min-height: 43px !important;
+  max-height: none !important;
+  gap: 2px 6px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  contain: none !important;
+  clip-path: none !important;
+  list-style: none !important;
+}
+html.ag-classic .p-nav .p-nav-list::before,
+html.ag-classic .p-nav .p-nav-list::after { display: none !important; content: none !important; }
+html.ag-classic .p-nav .p-nav-list > li {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  flex-flow: row nowrap !important;
+  align-items: center !important;
+  position: relative !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  float: none !important;
+  overflow: visible !important;
+  contain: none !important;
+  clip-path: none !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  flex-flow: row nowrap !important;
+  align-items: center !important;
+  position: relative !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 43px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: var(--agc-layout-nav) !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  isolation: auto !important;
+  contain: none !important;
+  clip-path: none !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl::after { display: none !important; content: none !important; }
+html.ag-classic .p-nav .p-nav-list .p-navEl.is-selected {
+  background: rgba(80,205,137,.08) !important;
+  color: var(--agc-layout-accent) !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl:hover {
+  color: var(--agc-layout-accent) !important;
+  background: rgba(80,205,137,.06) !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl.is-menuOpen {
+  color: #e5f9f9 !important;
+  background: var(--agc-layout-accent) !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl-link {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 5px !important;
+  width: auto !important;
+  height: 43px !important;
+  min-height: 43px !important;
+  padding: 0 17px !important;
+  margin: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+  float: none !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl-link--splitMenu { padding-right: 3px !important; }
+html.ag-classic .p-nav .p-nav-list .p-navEl-link .guard-nav-text {
+  display: inline !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  clip-path: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  pointer-events: auto !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl-link::before {
+  flex: 0 0 15px !important;
+  width: 15px !important;
+  min-width: 15px !important;
+  height: 15px !important;
+  margin: 0 !important;
+  background-color: currentColor !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl-splitTrigger {
+  display: inline-flex !important;
+  flex: 0 0 25px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 25px !important;
+  height: 43px !important;
+  margin: 0 5px 0 0 !important;
+  padding: 0 !important;
+  opacity: .8 !important;
+  background: transparent !important;
+  border: 0 !important;
+  color: inherit !important;
+  float: none !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl-splitTrigger::after {
+  opacity: 1 !important;
+  width: 12px !important;
+  height: 12px !important;
+  transform: rotate(90deg) !important;
+}
+html.ag-classic .p-nav .p-nav-list .p-navEl-splitTrigger[aria-expanded='true']::after {
+  transform: rotate(-90deg) !important;
+}
+/* The live desktop menu uses a sidebar accordion. Anchor it to the tab without
+   overriding hidden or aria state, so the existing click/keyboard handlers work. */
+html.ag-classic .p-nav .p-nav-list .p-navEl > .guard-nav-branch {
+  position: absolute !important;
+  position-anchor: none !important;
+  inset: 100% auto auto 0 !important;
+  width: max-content !important;
+  min-width: 220px !important;
+  max-width: min(390px, calc(100vw - 32px)) !important;
+  max-height: 58vh !important;
+  height: auto !important;
+  margin: 4px 0 0 !important;
+  padding: 0 !important;
+  overflow: auto !important;
+  border: 1px solid var(--agc-layout-border) !important;
+  border-radius: 10px !important;
+  color: var(--agc-layout-fg) !important;
+  background: var(--agc-layout-panel) !important;
+  box-shadow: 0 12px 32px #0006 !important;
+  z-index: 650 !important;
+  contain: none !important;
+  transform: none !important;
+}
+html.ag-classic .p-nav .guard-nav-branch > .menu-content {
+  padding: 5px !important;
+  background: var(--agc-layout-panel) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+html.ag-classic .p-nav .guard-nav-branch .menu-linkRow {
+  display: flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  width: 100% !important;
+  min-height: 34px !important;
+  height: auto !important;
+  padding: 6px 10px !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  white-space: normal !important;
+  color: var(--agc-layout-muted) !important;
+  background: transparent !important;
+  background-image: none !important;
+  border-radius: 6px !important;
+}
+html.ag-classic .p-nav .guard-nav-branch .menu-linkRow.u-indentDepth1 { padding-left: 25px !important; }
+html.ag-classic .p-nav .guard-nav-branch .menu-linkRow::after { content: none !important; display: none !important; }
+html.ag-classic .p-nav .guard-nav-branch .menu-linkRow:hover { color: var(--agc-layout-accent) !important; background: #252537 !important; }
+/* Preserve the current collapse control and its setting. The classic horizontal
+   collapsed variant uses icon-only tabs rather than taking up a fixed left rail. */
+html.ag-classic .p-nav .guard-crm-sidebar-toggle {
+  display: inline-grid !important;
+  place-items: center !important;
+  flex: 0 0 auto !important;
+  align-self: center !important;
+  position: static !important;
+  width: 30px !important;
+  height: 30px !important;
+  margin: 0 0 0 8px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--agc-layout-accent) !important;
+  border: 1px solid var(--agc-layout-border) !important;
+  border-radius: 6px !important;
+}
+html.ag-classic[data-guard-sidebar-collapsed='true'] .p-nav .p-nav-list .p-navEl-link { padding-inline: 12px !important; }
+html.ag-classic[data-guard-sidebar-collapsed='true'] .p-nav .p-nav-list .guard-nav-text {
+  display: inline-block !important;
+  width: 1px !important;
+  height: 1px !important;
+  position: absolute !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+}
+/* Moderator/staff toolbar stays functional if present; never modify its links,
+   badges, data, or controls. Keep the current menu markup visible horizontally. */
+html.ag-classic .p-staffBar[data-guard-staff-tools] {
+  flex: 1 1 100% !important;
+  display: block !important;
+  width: 100% !important;
+  max-height: none !important;
+  margin: 8px 0 0 !important;
+  padding: 8px 0 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 1px solid var(--agc-layout-border) !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-staffBar[data-guard-staff-tools] .p-staffBar-inner { padding: 0 !important; }
+html.ag-classic .p-staffBar[data-guard-staff-tools] .hScroller-scroll {
+  display: flex !important;
+  flex-flow: row wrap !important;
+  align-items: center !important;
+  height: auto !important;
+  overflow: visible !important;
+  gap: 4px !important;
+}
+html.ag-classic .p-staffBar[data-guard-staff-tools] .p-staffBar-link {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  height: 34px !important;
+  min-height: 34px !important;
+  color: var(--agc-layout-muted) !important;
+}
+html.ag-classic .p-staffBar[data-guard-staff-tools] .p-staffBar-link:hover {
+  color: var(--agc-layout-accent) !important;
+  background: rgba(80,205,137,.08) !important;
+}
+html.ag-classic .p-sectionLinks {
+  position: relative !important;
+  width: 100% !important;
+  inset: auto !important;
+  background: var(--agc-layout-panel) !important;
+  color: var(--agc-layout-nav) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--agc-layout-border) !important;
+}
+
+/* Standard XenForo content column with its 280px right sidebar. */
+html.ag-classic .p-body {
+  display: flex !important;
+  align-items: stretch !important;
+  flex: 1 1 auto !important;
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  min-height: 1px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-body-inner {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  padding-block: 10px 20px !important;
+  min-width: 0 !important;
+  background: transparent !important;
+}
+html.ag-classic .p-body-main {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 1px !important;
+  padding: 0 !important;
+  margin: 0 0 auto !important;
+}
+html.ag-classic .p-body-main--withSidebar,
+html.ag-classic .p-body-main--withSideNav {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  grid-template-columns: none !important;
+}
+html.ag-classic .p-body-main > :is(.p-body-contentCol,.p-body-sidebarCol,.p-body-sideNavCol) { display: none !important; }
+html.ag-classic .p-body-main > .p-body-content {
+  flex: 1 1 0% !important;
+  display: block !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding-inline: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+html.ag-classic .p-body-main > .p-body-sidebar,
+html.ag-classic .p-body-main > .p-body-sideNav {
+  flex: 0 0 280px !important;
+  display: block !important;
+  position: static !important;
+  inset: auto !important;
+  width: 280px !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  align-self: flex-start !important;
+}
+html.ag-classic[data-guard-right-sidebar-collapsed='true'] .p-body-main--withSidebar {
+  gap: 0 !important;
+}
+html.ag-classic[data-guard-right-sidebar-collapsed='true'] .p-body-main > .p-body-sidebar {
+  flex: 0 0 0px !important;
+  width: 0 !important;
+  overflow: hidden !important;
+}
+html.ag-classic .p-body-pageContent { min-width: 0 !important; max-width: 100% !important; }
+html.ag-classic .p-body-header {
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+}
+html.ag-classic .p-body-header .p-title-value,
+html.ag-classic .guard-forum-heading .p-title-value {
+  font-size: 22px !important;
+  line-height: 1.4 !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+}
+html.ag-classic .p-footer {
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: var(--agc-layout-bg) !important;
+  color: var(--agc-layout-muted) !important;
+  font-size: 13px !important;
+}
+html.ag-classic .p-footer-inner { padding-block: 6px 10px !important; }
+/* Compact screens retain XenForo's existing accessible off-canvas control. */
+@media (max-width: 799px) {
+  html.ag-classic .p-header {
+    position: sticky !important;
+    top: 0 !important;
+    padding: 6px 0 !important;
+    border-bottom: 1px solid var(--agc-layout-border) !important;
+  }
+  html.ag-classic .p-header-content > .p-header-logo { display: none !important; }
+  html.ag-classic .p-header-content > .p-nav-smallLogo {
+    display: flex !important;
+    flex: 0 1 auto !important;
+    align-items: center !important;
+    position: static !important;
+    width: auto !important;
+    max-width: 120px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 auto 0 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  html.ag-classic .p-nav-smallLogo img { width: 120px !important; max-height: 43px !important; }
+  html.ag-classic .p-header-content > .p-nav-menuTrigger {
+    display: inline-flex !important;
+    flex: 0 0 36px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    min-width: 36px !important;
+    height: 36px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--agc-layout-accent) !important;
+    background: transparent !important;
+    border: 1px solid var(--agc-layout-border) !important;
+    border-radius: 6px !important;
+  }
+  html.ag-classic .p-header .p-nav-opposite .p-navgroup-link:not([hidden]) {
+    min-width: 34px !important;
+    max-width: 100px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    padding: 5px !important;
+    margin-left: 5px !important;
+  }
+  html.ag-classic .p-navSticky { display: none !important; }
+  html.ag-classic .p-body-main--withSidebar,
+  html.ag-classic .p-body-main--withSideNav {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  html.ag-classic .p-body-main > :is(.p-body-content,.p-body-sidebar,.p-body-sideNav) {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  html.ag-classic .p-body-main > .p-body-sidebar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+  }
+  html.ag-classic .p-body-main > .p-body-sidebar > * {
+    flex: 1 1 260px !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+  html.ag-classic[data-guard-right-sidebar-collapsed='true'] .p-body-main > .p-body-sidebar {
+    display: none !important;
+  }
+}
+@media (max-width: 480px) {
+  html.ag-classic .p-header-content > .p-nav-opposite {
+    flex: 1 1 100% !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+  }
+  html.ag-classic .p-header .p-nav-opposite .p-navgroup-link:not([hidden]) {
+    margin-left: 3px !important;
+  }
+  html.ag-classic .p-body-main > .p-body-sidebar { display: block !important; }
+  html.ag-classic .p-body-main > .p-body-sidebar > * { margin-bottom: 10px !important; }
+}
+
+/* Original archived typography, OFL-licensed local Poppins. Cyrillic falls back to the original system stack. */
+@font-face { font-family: "AG Classic Poppins"; src: url("assets/fonts/Poppins-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "AG Classic Poppins"; src: url("assets/fonts/Poppins-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "AG Classic Poppins"; src: url("assets/fonts/Poppins-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "AG Classic Poppins"; src: url("assets/fonts/Poppins-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+html#XF.ag-classic, html#XF.ag-classic body, html#XF.ag-classic .p-pageWrapper, html#XF.ag-classic :is(.p-navEl-link,.node-title,.structItem-title,.memberHeader-name,.input, .button) { font-family: "AG Classic Poppins", Poppins, "Helvetica Neue", Helvetica, Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", Arial, sans-serif !important; }
+
+/* Classic horizontal navigation: the new sidebar opens the selected branch by default.
+   Keep the real toggle and URLs, but do not cover the page after the pointer/focus leaves. */
+@media (min-width:800px) {
+  html#XF.ag-classic .p-nav-list > li:not(:hover):not(:focus-within) .p-navEl > .guard-nav-branch {
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  html#XF.ag-classic .p-nav-list > li:not(:hover):not(:focus-within) .p-navEl.is-menuOpen {
+    background: rgba(80,205,137,.08) !important;
+    color: #50cd89 !important;
+  }
+}

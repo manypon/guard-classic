@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guard Classic for Arizona Guard</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main class="panel">
+    <header class="brand">
+      <img class="brand-icon" src="icons/classic.svg" width="48" height="48" alt="">
+      <div>
+        <p class="eyebrow">ЛОКАЛЬНАЯ ТЕМА</p>
+        <h1>Guard Classic</h1>
+        <p class="subtitle">Arizona Guard · 2026 · unofficial</p>
+      </div>
+      <span class="version">v1.0.7</span>
+    </header>
+
+    <section class="theme-card" aria-label="Оформление форума">
+      <p class="tag">ОФОРМЛЕНИЕ ФОРУМА</p>
+      <div class="switch-row">
+        <div class="switch-copy">
+          <label for="enabled">Старая тема</label>
+          <p>Классический тёмный стиль</p>
+        </div>
+        <input type="checkbox" class="switch-input" id="enabled" role="switch" aria-describedby="state-text" disabled>
+        <label class="switch" for="enabled" aria-hidden="true"><span></span></label>
+      </div>
+      <div class="mini-preview" aria-hidden="true">
+        <div class="mini-header">
+          <span class="mini-logo"></span><span class="mini-nav"></span><span class="mini-mini"></span><span class="mini-mini"></span>
+        </div>
+        <div class="mini-body">
+          <div class="mini-forum">
+            <span class="mini-title"></span>
+            <div class="mini-line"><i></i><b></b><small></small></div>
+            <div class="mini-line"><i></i><b></b><small></small></div>
+            <div class="mini-line"><i></i><b></b><small></small></div>
+          </div>
+          <div class="mini-sidebar">
+            <span class="mini-title"></span>
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+      <p id="state-text" class="state" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="state-label">Загрузка настроек…</span>
+      </p>
+    </section>
+
+    <footer class="privacy">
+      <svg viewBox="0 0 24 24" fill="none" width="16" height="16" aria-hidden="true">
+        <path d="M12 3 19 6v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p>Только forum.arzguard.com.<br>Не меняет аккаунт, данные и функции форума.</p>
+    </footer>
+  </main>
+</body>
+</html>

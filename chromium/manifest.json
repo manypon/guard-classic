@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Guard Classic for Arizona Guard",
+  "short_name": "Guard Classic",
+  "version": "1.0.12",
+  "description": "Возвращает привычное старое оформление форума Arizona Guard. Работает только на forum.arzguard.com.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Guard Classic for Arizona Guard",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/classic-48.png",
+      "96": "icons/classic-96.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://forum.arzguard.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "48": "icons/classic-48.png",
+    "96": "icons/classic-96.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/fonts/Poppins-Regular.ttf",
+        "assets/fonts/Poppins-Medium.ttf",
+        "assets/fonts/Poppins-SemiBold.ttf",
+        "assets/fonts/Poppins-Bold.ttf"
+      ],
+      "matches": [
+        "https://forum.arzguard.com/*"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "https://forum.arzguard.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "minimum_chrome_version": "106"
+}

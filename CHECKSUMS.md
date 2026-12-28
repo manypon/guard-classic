@@ -1,0 +1,7 @@
+# Контрольные суммы исходных пакетов
+
+SHA-256:
+
+`A1902818362D8EA4AF542D7772B861DB3E1C8CD0AB61EB7DA49FA87F1D00ED7F` — Guard-Classic-Chromium-1.0.12.zip
+
+`065408DAFD3C4ADF290FA1F4457391F814CDD6557D9F37093DC32E8360834E43` — Guard-Classic-Firefox-AMO-1.0.7.zip (неподписанный пакет, переданный Mozilla)
