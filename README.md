@@ -7,9 +7,9 @@
 | Браузер | Версия | Установка |
 | --- | --- | --- |
 | Firefox (настольная версия) | 1.0.8 | [Mozilla Add-ons](https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/): 1.0.7 на проверке, обновление 1.0.8 готовится к отправке |
-| Chrome / Chromium | 1.0.13 | [Скачать ZIP](packages/Guard-Classic-Chromium-1.0.13.zip) |
-| Microsoft Edge | 1.0.13 | [Скачать ZIP Chromium](packages/Guard-Classic-Chromium-1.0.13.zip); тест в Edge пока не выполнен |
-| Opera | 1.0.13 | [Скачать ZIP Opera](packages/Guard-Classic-Opera-1.0.13.zip); отправлена на модерацию в [Opera Add-ons](https://addons.opera.com/ru/extensions/details/guard-classic-for-arizona-guard/) |
+| Chrome / Chromium | 1.0.13 | [Скачать ZIP](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip) |
+| Microsoft Edge | 1.0.13 | [Скачать ZIP Chromium](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip); тест в Edge пока не выполнен |
+| Opera | 1.0.13 | [Скачать ZIP Opera](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Opera-1.0.13.zip); отправлена на модерацию в [Opera Add-ons](https://addons.opera.com/ru/extensions/details/guard-classic-for-arizona-guard/) |
 
 ## Возможности
 
@@ -30,7 +30,7 @@
 
 ## Firefox
 
-Публичная сборка 1.0.7 передана Mozilla на проверку. Обновление [1.0.8](packages/Guard-Classic-Firefox-AMO-1.0.8.zip) подготовлено, но ещё не подписано. После одобрения установка будет доступна из Mozilla Add-ons. Неподписанный исходный ZIP предназначен только для разработки: его можно временно загрузить через `about:debugging#/runtime/this-firefox`, выбрав `manifest.json` в распакованной папке. Обычная установка требует подписи Mozilla.
+Публичная сборка 1.0.7 передана Mozilla на проверку. Обновление [1.0.8](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Firefox-AMO-1.0.8.zip) подготовлено, но ещё не подписано. После одобрения установка будет доступна из Mozilla Add-ons. Неподписанный исходный ZIP предназначен только для разработки: его можно временно загрузить через `about:debugging#/runtime/this-firefox`, выбрав `manifest.json` в распакованной папке. Обычная установка требует подписи Mozilla.
 
 ## Исходники
 
