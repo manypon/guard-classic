@@ -2,14 +2,14 @@
 
 > Неофициальное бесплатное расширение, возвращающее привычное оформление форума [Arizona Guard](https://forum.arzguard.com/).
 
-[**Сайт Guard Classic**](https://guard-classic-site.vercel.app/) — установка, обновления и поддержка.
+[**Сайт Guard Classic**](https://guard-classic.vercel.app/) — установка, обновления и поддержка.
 
 ## Скачать
 
 | Браузер | Версия | Установка |
 | --- | --- | --- |
 | Firefox (настольная версия) | 1.0.8 | [Mozilla Add-ons](https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/): 1.0.7 на проверке, обновление 1.0.8 готовится к отправке |
-| Stylus (CSS-тема) | 1.0.13 | [Установить тему](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) после установки Stylus |
+| Stylus (CSS-тема) | 1.0.13 | [UserStyles.world](https://userstyles.world/style/32316/guard-classic-for-arizona-guard) или [прямая установка](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) |
 | Chrome / Chromium | 1.0.13 | [Скачать ZIP](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip) |
 | Microsoft Edge | 1.0.13 | [Скачать ZIP Chromium](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip); тест в Edge пока не выполнен |
 | Opera | 1.0.13 | [Скачать ZIP Opera](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Opera-1.0.13.zip); отправлена на модерацию в [Opera Add-ons](https://addons.opera.com/ru/extensions/details/guard-classic-for-arizona-guard/) |
@@ -25,7 +25,7 @@
 ## Установка через Stylus
 
 1. Установите [Stylus для Chrome/Chromium](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) или [Stylus для Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
-2. Откройте [Guard Classic UserCSS](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) и подтвердите «Install style».
+2. Откройте [карточку Guard Classic на UserStyles.world](https://userstyles.world/style/32316/guard-classic-for-arizona-guard) и нажмите Install, либо откройте [Guard Classic UserCSS](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) и подтвердите «Install style».
 
 Это самостоятельная CSS-тема, а не пакет расширения. Её можно включать и выключать через Stylus; не включайте одновременно обычное расширение Guard Classic. Совместимость конкретных мобильных браузеров не проверялась.
 
