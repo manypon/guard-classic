@@ -1,7 +1,7 @@
 /* Guard Classic - Chromium MV3; only local CSS on the exact forum origin. */
 'use strict';
 const ORIGIN = 'https://forum.arzguard.com';
-const FILES = ['layout.css', 'components.css', 'details.css', 'holiday.css'];
+const FILES = ['layout.css', 'components.css', 'details.css', 'archive.css', 'holiday.css'];
 let cssPromise;
 function localStyles() {
   if (!cssPromise) {

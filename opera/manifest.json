@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Guard Classic for Arizona Guard",
   "short_name": "GuardClassic",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "description": "Возвращает привычное старое оформление форума Arizona Guard. Работает только на forum.arzguard.com.",
   "permissions": [
     "storage",
