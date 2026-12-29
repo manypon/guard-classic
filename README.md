@@ -9,7 +9,7 @@
 | Браузер | Версия | Установка |
 | --- | --- | --- |
 | Firefox (настольная версия) | 1.0.8 | [Mozilla Add-ons](https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/): 1.0.7 на проверке, обновление 1.0.8 готовится к отправке |
-| Stylus (CSS-тема) | 1.0.13 | [UserStyles.world](https://userstyles.world/style/32316/guard-classic-for-arizona-guard) или [прямая установка](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) |
+| Stylus (CSS-тема) | 1.0.14 | [UserStyles.world](https://userstyles.world/style/32316/guard-classic-for-arizona-guard) или [прямая установка](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) |
 | Chrome / Chromium | 1.0.13 | [Скачать ZIP](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip) |
 | Microsoft Edge | 1.0.13 | [Скачать ZIP Chromium](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip); тест в Edge пока не выполнен |
 | Opera | 1.0.13 | [Скачать ZIP Opera](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Opera-1.0.13.zip); отправлена на модерацию в [Opera Add-ons](https://addons.opera.com/ru/extensions/details/guard-classic-for-arizona-guard/) |
