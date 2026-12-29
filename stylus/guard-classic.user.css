@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Guard Classic for Arizona Guard
 @namespace    https://github.com/manypon/guard-classic
-@version      1.0.18
+@version      1.0.19
 @description  Возвращает привычное старое оформление форума Arizona Guard. Только forum.arzguard.com. Неофициальная тема.
 @author       manypon
 @license      MIT
@@ -3352,6 +3352,70 @@ html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-thread_view .blo
 }
 html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-thread_view .block--messages .message-body .bbWrapper a:not(.username):not(.button):not([class*="label"]):not([style*="color"]) {
   color: var(--ag-detail-accent, #50cd89) !important;
+}
+
+/* Classic profile header, Stylus-only parity.
+   The native CRM summary aligns badges to its far edge and its metadata
+   wrapper is more specific than the old banner transparency reset. */
+html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader--withBanner .memberHeader-main :is(.memberHeader-blurbContainer,.memberHeader-blurb,.guard-crm-profile-summary,.guard-crm-profile-controls,.guard-crm-profile-metaGroup,[data-guard-profile-meta],.pairs):not([hidden]):not(.u-hidden) {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader--withBanner .memberHeader-main :is(.memberHeader-blurbContainer,.guard-crm-profile-summary,.guard-crm-profile-controls,.guard-crm-profile-metaGroup,[data-guard-profile-meta]):not([hidden]):not(.u-hidden)::before,
+html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader--withBanner .memberHeader-main :is(.memberHeader-blurbContainer,.guard-crm-profile-summary,.guard-crm-profile-controls,.guard-crm-profile-metaGroup,[data-guard-profile-meta]):not([hidden]):not(.u-hidden)::after {
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+@media (min-width:481px) {
+  html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader .memberHeader-mainContent .guard-crm-profile-summary:not([hidden]):not(.u-hidden) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 3px !important;
+    text-align: left !important;
+  }
+  html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader .guard-crm-profile-summary .featuredBadges:not([hidden]):not(.u-hidden):not(:empty) {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    align-self: flex-start !important;
+    justify-self: start !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+    margin: 3px 0 0 !important;
+    padding: 0 !important;
+    gap: 6px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: 0 !important;
+  }
+  html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader .memberHeader-main .guard-crm-profile-controls:not([hidden]):not(.u-hidden) :is(.guard-crm-profile-metaGroup,[data-guard-profile-meta],.pairs):not([hidden]):not(.u-hidden) {
+    width: fit-content !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    align-self: start !important;
+    justify-self: start !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+  html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-member_view .memberHeader .memberHeader-main .guard-crm-profile-controls [data-guard-profile-meta] .pairs > dd:not([hidden]):not(.u-hidden) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    transform: none !important;
+  }
 }
 
 } /* guardOverrides */
