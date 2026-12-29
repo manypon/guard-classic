@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Guard Classic for Arizona Guard
 @namespace    https://github.com/manypon/guard-classic
-@version      1.0.17
+@version      1.0.18
 @description  Возвращает привычное старое оформление форума Arizona Guard. Только forum.arzguard.com. Неофициальная тема.
 @author       manypon
 @license      MIT
@@ -3333,6 +3333,25 @@ html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-thread_view .mes
   border: 1px solid var(--ag-detail-border,#2b2b40) !important;
   color: var(--ag-detail-muted,#a1a5b7) !important;
   border-radius: 6px !important;
+}
+
+/* Post typography: match the Firefox standalone text stack, not the
+   embedded Poppins navigation face. Leave BBCode inline formatting intact. */
+html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-thread_view .block--messages .message-body {
+  font-family: var(--ag-font, Poppins, "Helvetica Neue", Helvetica, Arial, sans-serif) !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  letter-spacing: normal !important;
+}
+html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-thread_view .block--messages .message-body .bbWrapper:not([style*="font-family"]) {
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  letter-spacing: inherit !important;
+  line-height: inherit !important;
+}
+html#XF:root:not(#agc-a#agc-b#agc-c#agc-d#agc-e#agc-f).template-thread_view .block--messages .message-body .bbWrapper a:not(.username):not(.button):not([class*="label"]):not([style*="color"]) {
+  color: var(--ag-detail-accent, #50cd89) !important;
 }
 
 } /* guardOverrides */
