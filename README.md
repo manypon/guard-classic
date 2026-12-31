@@ -11,7 +11,7 @@
 
 | Браузер | Версия | Установка |
 | --- | --- | --- |
-| Firefox (настольная версия) | 1.0.8 | [Mozilla Add-ons](https://addons.mozilla.org/ru/firefox/addon/guard-classic-for-arizona-guar/): 1.0.7 на проверке, обновление 1.0.8 готовится к отправке |
+| Firefox (настольная версия) | 1.0.7 | [Установить из Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/arizona-guard-classic/) |
 | Stylus (CSS-тема) | 1.0.19 | [UserStyles.world](https://userstyles.world/style/32316/guard-classic-for-arizona-guard) или [прямая установка](https://raw.githubusercontent.com/manypon/guard-classic/main/stylus/guard-classic.user.css) |
 | Chrome / Chromium | 1.0.13 | [Скачать ZIP](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip) |
 | Microsoft Edge | 1.0.13 | [Скачать ZIP Chromium](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Chromium-1.0.13.zip); тест в Edge пока не выполнен |
@@ -43,7 +43,7 @@
 
 ## Firefox
 
-Публичная сборка 1.0.7 передана Mozilla на проверку. Обновление [1.0.8](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Firefox-AMO-1.0.8.zip) подготовлено, но ещё не подписано. После одобрения установка будет доступна из Mozilla Add-ons. Неподписанный исходный ZIP предназначен только для разработки: его можно временно загрузить через `about:debugging#/runtime/this-firefox`, выбрав `manifest.json` в распакованной папке. Обычная установка требует подписи Mozilla.
+Версия 1.0.7 прошла проверку Mozilla и [опубликована в Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/arizona-guard-classic/). Требуется Firefox 140 или новее. Обновление [1.0.8](https://github.com/manypon/guard-classic/releases/download/v1.0.13/Guard-Classic-Firefox-AMO-1.0.8.zip) подготовлено, но ещё не подписано. Неподписанный исходный ZIP предназначен только для разработки: его можно временно загрузить через `about:debugging#/runtime/this-firefox`, выбрав `manifest.json` в распакованной папке. Обычная установка требует подписи Mozilla.
 
 ## Исходники
 
