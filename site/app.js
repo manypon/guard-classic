@@ -20,22 +20,28 @@
       heading?.focus({preventScroll:true});
     }
   }
+  const browserRoutes = Object.freeze({'install-edge':'edge','install-opera':'opera'});
   function fromHash(moveFocus) {
     const id = location.hash.slice(1);
     // The accessible skip link remains an ordinary in-page anchor.
     if (id === 'main') { if (!moveFocus) activate('home',false); return; }
-    activate(id, moveFocus);
+    if (Object.hasOwn(browserRoutes,id)) {
+      selectBrowser(browserRoutes[id]);
+      activate('install',moveFocus);
+    } else {
+      if (id === 'install') selectBrowser('chrome');
+      activate(id,moveFocus);
+    }
   }
-  fromHash(false);
   window.addEventListener('hashchange', () => fromHash(true));
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
     if (!link || event.defaultPrevented || event.button!==0 ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const id = link.hash.slice(1);
-    if (allowed.has(id) && location.hash === link.hash) {
+    if ((allowed.has(id) || Object.hasOwn(browserRoutes,id)) && location.hash === link.hash) {
       event.preventDefault();
-      activate(id,true);
+      fromHash(true);
     }
   });
   const commands = Object.freeze({chrome:'chrome://extensions', edge:'edge://extensions', opera:'opera://extensions'});
@@ -43,15 +49,23 @@
   const copy=document.getElementById('copy-address');
   const feedback=document.getElementById('copy-status');
   const options=[...document.querySelectorAll('[data-browser]')];
+  function selectBrowser(browser) {
+    if (!Object.hasOwn(commands,browser)) return;
+    for (const item of options) item.setAttribute('aria-pressed',String(item.dataset.browser===browser));
+    address.textContent=commands[browser];
+    feedback.textContent='';
+  }
   for (const button of options) {
     button.addEventListener('click', () => {
       const browser=button.dataset.browser;
       if (!Object.hasOwn(commands,browser)) return;
-      for (const item of options) item.setAttribute('aria-pressed',String(item===button));
-      address.textContent=commands[browser];
-      feedback.textContent='';
+      selectBrowser(browser);
+      // Preserve the choice on reload and Back/Forward without scrolling the selected button away.
+      const route=browser==='chrome' ? '#install' : '#install-'+browser;
+      if (location.hash!==route) history.replaceState(null,'',route);
     });
   }
+  fromHash(false);
   copy?.addEventListener('click', async () => {
     const value=address.textContent;
     try {
